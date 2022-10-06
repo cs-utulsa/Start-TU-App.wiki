@@ -1,0 +1,22 @@
+Database implementation: 
+- Use SQLLite as a local filesystem database on the client 
+
+General Features:
+- Interact with third-party platforms tied to existing TU software. 
+- Store a list of clubs that the user is associated with. 
+- Store a list of building attributes 
+
+Use requirements: 
+- Store a list of classes, building locations, and times 
+- Store user profile attributes (name, major, profile picture, etc.) 
+- Store the clubs that a user is associated with. 
+- Sync with the primary system for updates. 
+
+Map requirements with 
+- Sync with the students' schedule, calendar. 
+- Search for building locations. 
+- Current location with current direction. 
+
+Map design pane 
+- Integrated with a search pane, as well as a calendar tab. 
+- Color scheme aligned with Apple Maps 
