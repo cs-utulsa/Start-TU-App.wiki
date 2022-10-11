@@ -1,5 +1,5 @@
 ### 2-1. Clearly specify the complete set of hardware and software support you will use through out the semester to complete the project
-- SQLLite 
+- SQLite 
 - React Native 
 - Google Maps Integration 
 - Node.js
