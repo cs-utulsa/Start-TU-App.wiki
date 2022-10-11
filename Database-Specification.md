@@ -1,5 +1,5 @@
 Database implementation: 
-- Use SQLLite as a local filesystem database on the client 
+- Use SQLite as a local filesystem database on the client / communication with a local database connected to the network.
 
 General Features:
 - Interact with third-party platforms tied to existing TU software. 
