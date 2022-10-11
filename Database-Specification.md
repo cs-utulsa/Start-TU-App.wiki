@@ -12,11 +12,11 @@ Use requirements:
 - Store the clubs that a user is associated with. 
 - Sync with the primary system for updates. 
 
-Map requirements with 
+Map requirements: 
 - Sync with the students' schedule, calendar. 
 - Search for building locations. 
 - Current location with current direction. 
 
-Map design pane 
+Map design pane: 
 - Integrated with a search pane, as well as a calendar tab. 
 - Color scheme aligned with Apple Maps 
