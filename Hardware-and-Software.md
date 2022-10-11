@@ -1,4 +1,11 @@
-### 2-1. 	Clearly specify the complete set of hardware and software support you will use through out the semester to complete the project
+### 2-1. Clearly specify the complete set of hardware and software support you will use through out the semester to complete the project
 - SQLLite 
 - React Native 
-- Google Maps integration 
+- Google Maps Integration 
+- Node.js
+- Typescript 
+- Expo App
+- Local Network SQL Server
+- Figma 
+- Iphone
+- Visual Studio Code
