@@ -9,17 +9,22 @@ TU currently has too many apps for different things, and sometimes it gets a lit
 
 All of us went through the confusing process of trying to find our classes as freshmen. Sometimes even being late to things because you don’t know the difference between “Old U” and “New U”. This app is intended to help anyone that is unfamiliar with the TU campus to find exactly where they need to go based on either a class, Professor name, event name, or building name. 
 
+***
 
 We are using React Native and more to develop our software, check out our **Hardware and Software Specifications** [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Hardware-and-Software).
 
-  
+***
+
 There are a lot of things we want to accomplish, and we have both specific goals and stretch goals. Find more about our overall **Product Backlog** [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Product-Backlog).
 
+***
 
 We are currently on our first Sprint of three for this semester. our main goal was to finish the underlying framework of the app and get the project truly started, and you can find more about our **Goals for this Sprint** [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-Goals-and-Backlog).
 
+***
 
 We have been upkeeping this **Github Repo Wiki** as a way of tracking progress, as well as using multiple Github Projects and Issues to record important tasks and work done. Feel free to explore and get a feel for what we've accomplished so far, it's only just the beginning.
 
+***
 
 As the main goal for this sprint, we created a detailed **Architecture Diagram** that represents information flow within our App. it will always be a work in progress but you can find our initial version [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-Specific-Assigment).
