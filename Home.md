@@ -1,6 +1,6 @@
 ## Welcome to the Start-TU-App wiki!
 
-
+### Product Vision
 In this project, our goal is to design an application that is clean, easy to use, and multi-functioned for the TU community. [Learn more here](https://github.com/cs-utulsa/Start-TU-App/wiki/Product-Vision)
 
 ***
