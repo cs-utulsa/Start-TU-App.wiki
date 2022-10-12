@@ -13,7 +13,9 @@ Facilitator, Freshman, Upperclassman, Visitor.
 3-1-C. 	Prioritized backlog based on value and effort
 
 Backlog items: 
-- Create a working design template
+- Create a working design template:
+  - We want create a barebones mock up for the main page, map view, calendar, view, and event view that is user friendly.
+  
 - Implement a map of campus with the locations of classes and events.
 - Calendar implementation with the dates of classes and events.
 - Database communication between client app and backend 
