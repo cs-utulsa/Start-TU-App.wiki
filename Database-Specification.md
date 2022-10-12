@@ -1,4 +1,4 @@
-![](C:\Users\luker\Downloads\Database Draft)Database implementation: 
+Database implementation: 
 - Use SQLite as a local filesystem database on the client / communication with a local database connected to the network.
 
 General Features:
