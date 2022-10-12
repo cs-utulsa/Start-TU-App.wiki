@@ -4,10 +4,14 @@ We are working to create a PRODUCT VISION STUFF GOES HERE
 
 We are using React Native and more to develop our software, check out our Hardware and Software Specifications [here]().
 
+
 There are a lot of things we want to accomplish, and we have both specific goals and stretch goals. Find more about our overall Product Backlog [here]().
+
 
 We are currently on our first sprint of three for this semester. our main goal was to finish an Architecture review and get the project truly started, and you can find more about both of those things [here]().
 
+
 We have been upkeeping this Github Repo Wiki as a way of tracking progress, as well as using multiple Github Projects and Issues to record important tasks and work done. Feel free to explore and get a feel for what we've accomplished so far, it's only just the beginning.
+
 
 As the main goal for this sprint, we created a detailed Architecture Diagram that represents information flow within our App. it will always be a work in progress but you can find our initial version [here]().
