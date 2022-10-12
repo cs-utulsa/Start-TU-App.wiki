@@ -22,6 +22,5 @@ Map design pane:
 - Color scheme
 
 EER Draft:
-![Database Draft](https://user-images.githubusercontent.com/73131102/195386381-66c7ee65-cf2c-4595-8fb8-5e37f0640435.png)
-e aligned with Apple Maps 
+![Database Draft](https://user-images.githubusercontent.com/73131102/195386381-66c7ee65-cf2c-4595-8fb8-5e37f0640435.png) 
 
