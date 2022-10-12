@@ -28,3 +28,7 @@ We have been upkeeping this **Github Repo Wiki** as a way of tracking progress, 
 ***
 
 As the main goal for this sprint, we created a detailed **Architecture Diagram** that represents information flow within our App. it will always be a work in progress but you can find our initial version [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-Specific-Assigment).
+
+***
+
+## Members
