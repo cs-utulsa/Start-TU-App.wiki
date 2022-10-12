@@ -10,18 +10,22 @@ As of right now, early stage of development, we currently use software/hardware 
 
 ***
 
+## Product Backlog
 There are a lot of things we want to accomplish, and we have both specific goals and stretch goals. Find more about our overall **Product Backlog** [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Product-Backlog).
 
 ***
 
+## Spring Goals
 We are currently on our first Sprint of three for this semester. our main goal was to finish the underlying framework of the app and get the project truly started, and you can find more about our **Goals for this Sprint** [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-Goals-and-Backlog).
 
 ***
 
+## Github Repo Wiki
 We have been upkeeping this **Github Repo Wiki** as a way of tracking progress, as well as using multiple Github Projects and Issues to record important tasks and work done. Feel free to explore and get a feel for what we've accomplished so far, it's only just the beginning.
 
 ***
 
+## Architecture Diagram
 As the main goal for this sprint, we created a detailed **Architecture Diagram** that represents information flow within our App. it will always be a work in progress but you can find our initial version [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-Specific-Assigment).
 
 ***
