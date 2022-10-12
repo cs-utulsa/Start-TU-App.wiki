@@ -32,10 +32,9 @@ As the main goal for this sprint, we created a detailed **Architecture Diagram**
 ***
 
 ## Team Members
-Ben Hughes - Product Owner
-
-Bobby Ouyang - Product Manager
-Samantha Patron - Frontend Development
-Andres Galiasso - Backend Development 
-Jason Alfrey - Backend Development
+Ben Hughes - Product Owner<br>
+Bobby Ouyang - Product Manager<br>
+Samantha Patron - Frontend Development<br>
+Andres Galiasso - Backend Development<br> 
+Jason Alfrey - Backend Development<br>
 Luke Runnels - Backend Development
