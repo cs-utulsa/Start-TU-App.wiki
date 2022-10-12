@@ -6,4 +6,18 @@ This first sprint we really wanted to get a working App Development Environment 
 ## Sprint Backlog
 We started with a myriad of tasks based around our Sprint Goal, all able to be seen in the project linked above. Later down the line we realized that we needed more tasks surrounding this GitHub wiki, so we added more tasks related to the end of Sprint Presentation, as well as the Architecture Diagram and Review itself, as we hadn't really taken those into account yet.
 
-Below is our burn down chart for this sprint, as is evident, we were not able to get all of our tasks done, as the implementation of SQLite was a bit more time consuming than originally thought and didn't fit into the timeframe we had. That being said, there was a total of 28 Points allocated to our various tasks based on assumptions of time and effort needed, and we were able to complete 25 of them. For our first sprint, that isn't too bad. The spike in required 
+Below is our burn down chart for this sprint, as is evident, we were not able to get all of our tasks done, as the implementation of SQLite was a bit more time consuming than originally thought and didn't fit into the timeframe we had. That being said, there was a total of 28 Points allocated to our various tasks based on assumptions of time and effort needed, and we were able to complete 25 of them. For our first sprint, that isn't too bad. The spike in required work near the end was us adding several tasks for the end of sprint presentation. Fortunately we were able to delegate tasks and get them all done.
+
+## Sprint Retrospective
+This was the first Agile style Sprint that many of our team members had done, and the others still didn't have a ton of experience with this style of teamwork and development under their belts. As such, there were some things that went well and some things that didn't as is to be expected.
+
+Some of the things that we think particularly well for us:
+* Establishing a team dynamic and getting everyone comfortable with the communication channels we would be using, as well as familiarizing everyone with each other. 
+* Getting a quick and dirty development environment and Mobile App Platform working, allowing us to start getting used to the new frameworks and systems we were using. 
+* We were all pretty much agreed on the direction to take this project, allowing easy decision making and extremely effective brainstorming when necessary.
+* Individual task allotment was painless, and everyone worked on everything that was assigned to them and then some, allowing progress to be made when needed.
+
+Some of the things that we can improve on in the coming sprints:
+* Accurate record keeping, as the GitHub Project System is fairly new and not incredibly intuitive. It will take effort to mark down when tasks are completed, but shouldn't be too bad
+* Anticipating end of Sprint Tasks, obviously our task load almost doubled in the last couple of days of the sprint, and that obviously is not ideal so we hope to avoid that in the future with increased planning and trying to predict heavy workloads that can crop up.
+* 
