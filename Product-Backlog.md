@@ -14,8 +14,8 @@ Facilitator, Freshman, Upperclassman, Visitor.
 
 Backlog items: 
 - Create a working design template
-- Implement a map of campus with the locations of classes and events
-- Calendar implementation 
+- Implement a map of campus with the locations of classes and events.
+- Calendar implementation with the dates of classes and events.
 - Database communication between client app and backend 
 - Map implementation 
 - Database connection locally for each client.
