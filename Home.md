@@ -8,7 +8,7 @@ We are using React Native and more to develop our software, check out our Hardwa
 There are a lot of things we want to accomplish, and we have both specific goals and stretch goals. Find more about our overall Product Backlog [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Product-Backlog).
 
 
-We are currently on our first sprint of three for this semester. our main goal was to finish an Architecture review and get the project truly started, and you can find more about both of those things [here]().
+We are currently on our first Sprint of three for this semester. our main goal was to finish an Architecture Diagram and get the project truly started, and you can find more about our goals for this Sprint [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-Goals-and-Backlog).
 
 
 We have been upkeeping this Github Repo Wiki as a way of tracking progress, as well as using multiple Github Projects and Issues to record important tasks and work done. Feel free to explore and get a feel for what we've accomplished so far, it's only just the beginning.
