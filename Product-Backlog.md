@@ -18,5 +18,6 @@ Backlog items:
 - Calendar implementation 
 - Database communication between client app and backend 
 - Map implementation 
+- Database connection locally for each client.
 
 
