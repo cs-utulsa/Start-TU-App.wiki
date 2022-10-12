@@ -20,4 +20,4 @@ Some of the things that we think particularly well for us:
 Some of the things that we can improve on in the coming sprints:
 * Accurate record keeping, as the GitHub Project System is fairly new and not incredibly intuitive. It will take effort to mark down when tasks are completed, but shouldn't be too bad
 * Anticipating end of Sprint Tasks, obviously our task load almost doubled in the last couple of days of the sprint, and that obviously is not ideal so we hope to avoid that in the future with increased planning and trying to predict heavy workloads that can crop up.
-* 
+* Working in specified teams, as it is very easy for team members to naturally work independently, which can be less productive than people working together on the same task at the same time
