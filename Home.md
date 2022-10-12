@@ -16,7 +16,7 @@ In this project, our goal is to design an application that is clean, easy to use
 
 ## Hardware and Software
 As of right now, early stage of development, we currently use software/hardware such as React Native, Figma, VSCode, and [More](https://github.com/cs-utulsa/Start-TU-App/wiki/Hardware-and-Software). But we may add/use more as development proceeds. 
-.
+
 ***
 
 ## Product Backlog
