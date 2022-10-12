@@ -8,6 +8,8 @@ We started with a myriad of tasks based around our Sprint Goal, all able to be s
 
 Below is our burn down chart for this sprint, as is evident, we were not able to get all of our tasks done, as the implementation of SQLite was a bit more time consuming than originally thought and didn't fit into the timeframe we had. That being said, there was a total of 28 Points allocated to our various tasks based on assumptions of time and effort needed, and we were able to complete 25 of them. For our first sprint, that isn't too bad. The spike in required work near the end was us adding several tasks for the end of sprint presentation. Fortunately we were able to delegate tasks and get them all done.
 
+![](https://raw.githubusercontent.com/cs-utulsa/Start-TU-App/main/images/Sprint%201%20burndown.png)
+
 ## Sprint Retrospective
 This was the first Agile style Sprint that many of our team members had done, and the others still didn't have a ton of experience with this style of teamwork and development under their belts. As such, there were some things that went well and some things that didn't as is to be expected.
 
