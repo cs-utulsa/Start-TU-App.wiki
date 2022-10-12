@@ -30,7 +30,7 @@ We are currently on our first Sprint of three for this semester. our main goal w
 ***
 
 ## Github Repo Wiki
-We have been upkeeping this **Github Repo Wiki** as a way of tracking progress, as well as using multiple Github Projects and Issues to record important tasks and work done. Feel free to explore and get a feel for what we've accomplished so far, it's only just the beginning.
+We have been upkeeping this Github Repo Wiki as a way of tracking progress, as well as using multiple Github Projects and Issues to record important tasks and work done. Feel free to explore and get a feel for what we've accomplished so far, it's only just the beginning.
 
 ***
 
