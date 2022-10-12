@@ -4,7 +4,7 @@ We are working to create a PRODUCT VISION STUFF GOES HERE
 
 We are using React Native and more to develop our software, check out our Hardware and Software Specifications [here]().
 
-
+  
 There are a lot of things we want to accomplish, and we have both specific goals and stretch goals. Find more about our overall Product Backlog [here]().
 
 
