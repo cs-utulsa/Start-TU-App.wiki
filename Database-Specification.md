@@ -1,4 +1,4 @@
-Database implementation: 
+![](C:\Users\luker\Downloads\Database Draft)Database implementation: 
 - Use SQLite as a local filesystem database on the client / communication with a local database connected to the network.
 
 General Features:
@@ -19,4 +19,9 @@ Map requirements:
 
 Map design pane: 
 - Integrated with a search pane, as well as a calendar tab. 
-- Color scheme aligned with Apple Maps 
+- Color scheme
+
+EER Draft:
+![Database Draft](https://user-images.githubusercontent.com/73131102/195386381-66c7ee65-cf2c-4595-8fb8-5e37f0640435.png)
+e aligned with Apple Maps 
+
