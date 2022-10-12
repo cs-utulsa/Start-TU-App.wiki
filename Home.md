@@ -39,9 +39,4 @@ As the main goal for this sprint, we created a detailed **Architecture Diagram**
 
 ***
 ## Team Members
-Ben Hughes - Product Owner<br>
-Bobby Ouyang - Product Manager<br>
-Samantha Patron - Frontend Development<br>
-Andres Galiasso - Backend Development<br> 
-Jason Alfrey - Backend Development<br>
-Luke Runnels - Backend Development
+Find out who's on our team and each of our roles! [Full List](https://github.com/cs-utulsa/Start-TU-App/wiki/Team-Members)
