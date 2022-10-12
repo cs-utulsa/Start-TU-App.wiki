@@ -7,7 +7,7 @@ After MVP is done, we plan to work and give an update to the app that: allows ea
 
 TU currently has too many apps for different things, and sometimes it gets a little annoying having to switch from app to app or just to find something in general. So a couple of our team’s other long-term goals include (1) integrating an event calendar; (different event list for students/faculty/visitors) (2) Outlook email; (3) Food ordering services. 
 
-All of us went through the confusing process of trying to find our classes as freshmen. Sometimes even being late to things because you don’t know the difference between “Old U” and “New U”. This app is intended to help anyone that is unfamiliar with the TU campus to find exactly where they need to go based on either a class name, Professor name, event name, or building name. 
+All of us went through the confusing process of trying to find our classes as freshmen. Sometimes even being late to things because you don’t know the difference between “Old U” and “New U”. This app is intended to help anyone that is unfamiliar with the TU campus to find exactly where they need to go based on either a class name, Professor name, event name or building name. [Product Vision](https://github.com/cs-utulsa/Start-TU-App/wiki/Product-Vision)
 
 ***
 
