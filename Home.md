@@ -5,7 +5,7 @@ We are working to create a PRODUCT VISION STUFF GOES HERE
 We are using React Native and more to develop our software, check out our Hardware and Software Specifications [here]().
 
   
-There are a lot of things we want to accomplish, and we have both specific goals and stretch goals. Find more about our overall Product Backlog [here]().
+There are a lot of things we want to accomplish, and we have both specific goals and stretch goals. Find more about our overall Product Backlog [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Product-Backlog).
 
 
 We are currently on our first sprint of three for this semester. our main goal was to finish an Architecture review and get the project truly started, and you can find more about both of those things [here]().
