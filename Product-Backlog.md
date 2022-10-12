@@ -1,12 +1,12 @@
 ### 3-1. A list of all desired work on the project (User stories/acceptance criteria)
 #### User Stories
-Facilitator, Student, Outside User. 
+Facilitator, Freshman, Upperclassman, Visitor. 
 
 - As a facilitator, I would like to manage events through a calendar.
 - As a student, I would like to view relevant calendar events. 
 - As a student, I want to view events on the map as they appear on the calendar. 
-- As a student, I want to view a detailed map of campus with classes and events. 
-- As an outside user, I would like to view a map of campus. 
+- As a student new to campus, I want to view a detailed map of campus with classes and events. 
+- As a visitor, I would like to view a map of campus. 
 
 3-1-A. 	Each item has value to the users or customers of the product 
 3-1-B. 	Each item has estimated effort required
