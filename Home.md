@@ -1,11 +1,12 @@
-## Welcome to the Start-TU-App wiki!
+# Welcome to the Start-TU-App wiki!
 
-### Product Vision
+## Product Vision
 In this project, our goal is to design an application that is clean, easy to use, and multi-functioned for the TU community. [Learn more here](https://github.com/cs-utulsa/Start-TU-App/wiki/Product-Vision)
 
 ***
 
-We are using React Native and more to develop our software, check out our **Hardware and Software Specifications** [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Hardware-and-Software).
+## Hardware and Software
+As of right now, early stage of development, we currently use software/hardware such as React Native, Figma, VSCode, and more! [Full List](https://github.com/cs-utulsa/Start-TU-App/wiki/Hardware-and-Software) But may add more as development proceeds. 
 
 ***
 
