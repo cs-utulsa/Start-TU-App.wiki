@@ -1,6 +1,6 @@
 # Welcome to the Start-TU-App wiki!
 
-# Tahpe Of Contents
+# Table Of Contents
 1. [Product Vision](#product-vision)
 2. [Hardware and Software](#hardware-and-software)
 3. [Product Backlog](#product-backlog)
