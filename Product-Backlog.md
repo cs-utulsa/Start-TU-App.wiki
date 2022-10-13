@@ -9,10 +9,6 @@ Facilitator, Freshman, Upperclassman, Visitor.
 - As a student new to campus, I want to view a detailed map of campus with classes and events. 
 - As a visitor, I would like to view a map of campus. 
 
-3-1-A. 	Each item has value to the users or customers of the product 
-3-1-B. 	Each item has estimated effort required
-3-1-C. 	Prioritized backlog based on value and effort
-
 Backlog items: 
 - Create a working design template:
   - We wanted to create a barebones mock up for the main page, map view, calendar, view, and event view that is user friendly.
