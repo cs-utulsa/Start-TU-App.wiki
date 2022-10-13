@@ -1,4 +1,4 @@
-This is the wiki page for Sprint 1, you can find the GitHub Project for Sprint 1 [here](https://github.com/cs-utulsa/Start-TU-App/wiki)
+This is the wiki page for Sprint 1, you can find the GitHub Project for Sprint 1 [here](https://github.com/cs-utulsa/Start-TU-App)
 
 ## Sprint Goal: A Framework to Build Upon
 This first sprint we really wanted to get a working App Development Environment going, as well as just generally determine our layout for the main page, how we wanted to represent the information we were going to display, and begin with the very start of our implementation.
