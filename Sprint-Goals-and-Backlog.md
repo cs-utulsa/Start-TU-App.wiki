@@ -1,22 +1,22 @@
 This is the wiki page for Sprint 1, you can find the GitHub Project for Sprint 1 [here](https://github.com/cs-utulsa/Start-TU-App)
 
 ## Sprint Goal: A Framework to Build Upon
-This first sprint we really wanted to get a working App Development Environment going, as well as just generally determine our layout for the main page, how we wanted to represent the information we were going to display, and begin with the very start of our implementation.
+During this first sprint, we really wanted to get a working App Development Environment going, as well as just generally determine our layout for the main page, how we wanted to represent the information we were going to display and begin with the very start of our implementation.
 
 ## Sprint Backlog
-We started with a myriad of tasks based around our Sprint Goal, all able to be seen in the project linked above. Later down the line we realized that we needed more tasks surrounding this GitHub wiki, so we added more tasks related to the end of Sprint Presentation, as well as the Architecture Diagram and Review itself, as we hadn't really taken those into account yet.
+We started with a myriad of tasks based around our Sprint Goal, all able to be seen in the project linked above. Later down the line, we realized that we needed more tasks surrounding this GitHub wiki, so we added more tasks related to the end of Sprint Presentation, as well as the Architecture Diagram and Review itself, as we hadn't really taken those into account yet.
 
-Below is our burn down chart for this sprint, as is evident, we were not able to get all of our tasks done, as the implementation of SQLite was a bit more time consuming than originally thought and didn't fit into the timeframe we had. That being said, there was a total of 28 Points allocated to our various tasks based on assumptions of time and effort needed, and we were able to complete 25 of them. For our first sprint, that isn't too bad. The spike in required work near the end was us adding several tasks for the end of sprint presentation. Fortunately we were able to delegate tasks and get them all done.
+Below is our burn-down chart for this sprint, as is evident, we were not able to get all of our tasks done, as the implementation of SQLite was a bit more time-consuming than originally thought and didn't fit into the timeframe we had. That being said, there was a total of 28 Points allocated to our various tasks based on assumptions of time and effort needed, and we were able to complete 25 of them. For our first sprint, that isn't too bad. The spike in required work near the end was us adding several tasks for the end of the sprint presentation. Fortunately, we were able to delegate tasks and get them all done.
 
 ![](https://raw.githubusercontent.com/cs-utulsa/Start-TU-App/main/images/Sprint%201%20burndown.png)
 
 ## Sprint Retrospective
-This was the first Agile style Sprint that many of our team members had done, and the others still didn't have a ton of experience with this style of teamwork and development under their belts. As such, there were some things that went well and some things that didn't as is to be expected.
+This was the first Agile-style Sprint that many of our team members had done, and the others still didn't have a ton of experience with this style of teamwork and development under their belts. As such, there were some things that went well and some things that didn't as is to be expected.
 
 Some of the things that we think particularly well for us:
 * Establishing a team dynamic and getting everyone comfortable with the communication channels we would be using, as well as familiarizing everyone with each other. 
 * Getting a quick and dirty development environment and Mobile App Platform working, allowing us to start getting used to the new frameworks and systems we were using. 
-* We were all pretty much agreed on the direction to take this project, allowing easy decision making and extremely effective brainstorming when necessary.
+* We all pretty much agreed on the direction to take this project, allowing easy decision-making and extremely effective brainstorming when necessary.
 * Individual task allotment was painless, and everyone worked on everything that was assigned to them and then some, allowing progress to be made when needed.
 
 Some of the things that we can improve on in the coming sprints:
