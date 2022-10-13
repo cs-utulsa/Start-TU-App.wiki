@@ -21,5 +21,12 @@ Backlog items:
 - Database communication between client app and backend 
   - We need some backend javascript to connect to a database system, create a database model according the EER diagram, populate and querying the database, and send data in between the front-end and the database.
 
+User Stories:
+- As a student/facilitator, I want to log into my Start TU account
+  - Given: I want to log into my Start TU account
+  - And: I want to look info on my class as a student
+  - And: I want to look info on my class as a student
+  - And: I want to look info on my class as a student
+  - And: I want to look info on my class as a student
 
 
