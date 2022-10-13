@@ -1,3 +1,9 @@
-### 6-1. 	Sprint 1: An architecture diagram is required that explains at a high level how the system is to be designed and how information flows in, out, and between the components
-### 6-2. 	Sprint 2: A demo of your Minimum Viable Product
-### 6-3. 	Sprint 3: Create a Kickstarter style video (more details to come)
+## Architecture Diagram
+
+The main task for this sprint was a framework for which we could build on, and more specifically an Architecture Diagram that would serve to highlight how information will flow through our end product and demonstrate a little of how it will be used.
+
+Below is this diagram, made according to standard flowchart symbolism and with attention paid specifically to how data and input flows from one part to another. 
+
+![](https://raw.githubusercontent.com/cs-utulsa/Start-TU-App/main/images/Start%20TU%20Architecture%20Diagram.jpeg)
+
+The diagram assumes a user will start in the top left corner when they actually open up the app. They first have the choice of whether they are a Visitor or if they would like to actually sign in with a TU Account. If a user does not want to sign in they are directed to a Guest View with limited features. For example, they would be able to use the interactive map and find specific data about certain buildings. If a user signs in, they either sign in as a Facilitator or as a Student depending on their designation within the TU system. A User who is the former still can access the map information, but they can also create events that would get populated to the map of other users. The latter, students, would also be able to sync up their schedules to get class assignment notifications and the like, or if they want to follow an event they can be alerted when it starts. All of these information requests and updates flow directly from the Mobile App that makes up our Front End into the React Native Environment that makes up our Back End.
