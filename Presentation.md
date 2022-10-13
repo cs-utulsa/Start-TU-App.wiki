@@ -1,2 +1,0 @@
-### 7-1. 	You will have 7 minutes for presentation. Present within the time limit. Points will be deducted for taking more than 7 minutes. To make sure your presentations don’t take long, try to immediately setup your system as the previous group finishes their presentation.
-### 7-2. 	Your Presenation should include the following: Team Member introduction, Vision, goal(s), and backlogs, Demo or Architecture for Sprint 1,  Burndown Chart, Sprint review report, Sprint retrospective report (What did and did not work well? What do you need to start/stop doing?)
