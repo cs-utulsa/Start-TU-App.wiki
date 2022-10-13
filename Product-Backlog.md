@@ -1,5 +1,6 @@
-### 3-1. A list of all desired work on the project (User stories/acceptance criteria)
-#### User Stories
+We have created a GitHub Project for our entire Start TU App that has issues for the current Sprint as well as future goals and tasks that will need to get done for later implementation and final touches son our MVP. You can see that list of issues [here]()
+
+## User Stories
 Facilitator, Freshman, Upperclassman, Visitor. 
 
 - As a facilitator, I would like to manage events through a calendar.
