@@ -1,4 +1,4 @@
-We have created a GitHub Project for our entire Start TU App that has issues for the current Sprint as well as future goals and tasks that will need to get done for later implementation and final touches son our MVP. You can see that list of issues [here]()
+We have created a GitHub Project for our entire Start TU App that has issues for the current Sprint as well as future goals and tasks that will need to get done for later implementation and final touches son our MVP. You can see that list of issues [here](https://github.com/orgs/cs-utulsa/projects/5)
 
 ## User Stories
 Facilitator, Freshman, Upperclassman, Visitor. 
