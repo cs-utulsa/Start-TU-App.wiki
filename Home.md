@@ -4,6 +4,8 @@
 1. [Product Vision](#product-vision)
 2. [Hardware and Software](#hardware-and-software)
 3. [Sprint Goals](#sprint-goals)
+    * [Sprint 1](#sprint-1)
+    * [Sprint 2](#sprint-2)
 4. [Team Members](#team-members)
 
 ## Product Vision
@@ -22,6 +24,8 @@ There are a lot of things we want to accomplish, and we have both specific goals
 ***
 
 ## Sprint Goals
+### Sprint 1
+### Sprint 2
 We are currently on our first Sprint of three for this semester. our main goal was to finish the underlying framework of the app and get the project truly started, and you can find more details [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-Goals-and-Backlog).
 
 ***
