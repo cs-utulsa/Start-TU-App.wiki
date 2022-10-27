@@ -1,6 +1,7 @@
 # Table Of Contents
 1. [Overview](#overview)
 2. [Product Backlog](#product-backlog)
+3. [Github Repo Wiki](#github-repo-wiki)
 
 ## Overview
 This is our first Sprint of three for this semester. 
@@ -11,3 +12,8 @@ Our main goal was to finish the underlying framework of the app and get the proj
 
 ## Product Backlog
 There are a lot of things we want to accomplish, and we have both specific goals and stretch goals. [Full List Here](https://github.com/cs-utulsa/Start-TU-App/wiki/Product-Backlog).
+
+***
+
+## Github Repo Wiki
+We have been upkeeping this Github Repo Wiki as a way of tracking progress, as well as using multiple Github Projects and Issues to record important tasks and work done. Feel free to explore and get a feel for what we've accomplished so far, it's only just the beginning.
