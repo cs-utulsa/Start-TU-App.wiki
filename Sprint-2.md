@@ -13,8 +13,7 @@ Our main goal for this sprint is to create an MVP (minimal viable product), and 
 ***
 
 ## Database
-
-[temp link](https://github.com/cs-utulsa/Start-TU-App/wiki/Database)
+In this sprint, we finally integrated a database into our application! See full details [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Database)
 
 ***
 
