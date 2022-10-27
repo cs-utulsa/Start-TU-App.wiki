@@ -24,8 +24,8 @@ There are a lot of things we want to accomplish, and we have both specific goals
 ***
 
 ## Sprint Goals
-### Sprint 1 [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-1)
-### Sprint 2 [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-2)
+### [Sprint 1](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-1)
+### [Sprint 2](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-2)
 We are currently on our first Sprint of three for this semester. our main goal was to finish the underlying framework of the app and get the project truly started, and you can find more details [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-Goals-and-Backlog).
 
 ***
