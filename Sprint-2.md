@@ -7,3 +7,32 @@
 This is our second Sprint of three for this semester.
 
 Our main goal for this sprint is to create an MVP (minimal viable product), and you can find more details [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-Goals-and-Backlog-2).
+
+***
+
+## Database
+
+[temp]{}
+
+***
+
+## Map API
+
+[temp]{}
+
+*** 
+
+## UI
+
+[temp]{}
+
+
+
+
+
+
+
+
+
+
+
