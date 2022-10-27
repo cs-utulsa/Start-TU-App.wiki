@@ -24,11 +24,6 @@ As of right now, early stage of development, we currently use software/hardware 
 
 ***
 
-## Github Repo Wiki
-We have been upkeeping this Github Repo Wiki as a way of tracking progress, as well as using multiple Github Projects and Issues to record important tasks and work done. Feel free to explore and get a feel for what we've accomplished so far, it's only just the beginning.
-
-***
-
 ## Architecture Diagram
 As the main goal for this sprint, we created a detailed **Architecture Diagram** that represents information flow within our App. it will always be a work in progress but you can find our initial version [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-Specific-Assigment).
 
