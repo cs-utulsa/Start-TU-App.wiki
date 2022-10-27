@@ -12,19 +12,19 @@ Our main goal for this sprint is to create an MVP (minimal viable product), and 
 
 ## Database
 
-[temp]{}
+[temp]()
 
 ***
 
 ## Map API
 
-(temp){}
+[temp]()
 
 *** 
 
 ## UI
 
-[temp]{}
+[temp]()
 
 
 
