@@ -1,6 +1,6 @@
 # Table Of Contents
 1. [Overview](#overview)
-2. [Database](#databae)
+2. [Database](#database)
 3. [Map API](#map-api)
 4. [UI](#UI)
 
