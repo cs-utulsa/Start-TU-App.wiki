@@ -3,11 +3,8 @@
 # Table Of Contents
 1. [Product Vision](#product-vision)
 2. [Hardware and Software](#hardware-and-software)
-3. [Product Backlog](#product-backlog)
-4. [Sprint Goals](#sprint-goals)
-5. [Github Repo Wiki](#github-repo-wiki)
-6. [Architecture Diagram](#architecture-diagram)
-7. [Team Members](#team-members)
+3. [Sprint Goals](#sprint-goals)
+4. [Team Members](#team-members)
 
 ## Product Vision
 In this project, our goal is to design an application that is clean, easy to use, and multi-functioned for the TU community. [Learn More Here](https://github.com/cs-utulsa/Start-TU-App/wiki/Product-Vision)
