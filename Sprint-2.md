@@ -20,7 +20,7 @@ Our main goal for this sprint is to create an MVP (minimal viable product), and 
 
 ## Map API
 
-[temp link]()
+[temp link](https://github.com/cs-utulsa/Start-TU-App/wiki/Map-API)
 
 *** 
 
