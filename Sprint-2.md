@@ -18,7 +18,7 @@ Our main goal for this sprint is to create an MVP (minimal viable product), and 
 
 ## Map API
 
-[temp]{}
+(temp){}
 
 *** 
 
