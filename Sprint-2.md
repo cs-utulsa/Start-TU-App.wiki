@@ -18,13 +18,12 @@ In this sprint, we finally integrated a database into our application! See full 
 ***
 
 ## Map API
-We also integrated a Map API into our app. See full details [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Map-API)
+We also integrated a Map API into our app. See full details [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Map-API).
 
 *** 
 
 ## UI
-
-[temp link](https://github.com/cs-utulsa/Start-TU-App/wiki/UI)
+We did a lot of UI during this sprint as well, mainly focusing on the sign-in page and the general look of the application. More details [here](https://github.com/cs-utulsa/Start-TU-App/wiki/UI).
 
 
 
