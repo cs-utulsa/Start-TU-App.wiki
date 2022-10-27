@@ -18,11 +18,6 @@ As of right now, early stage of development, we currently use software/hardware 
 
 ***
 
-## Product Backlog
-There are a lot of things we want to accomplish, and we have both specific goals and stretch goals. [Full List Here](https://github.com/cs-utulsa/Start-TU-App/wiki/Product-Backlog).
-
-***
-
 ## Sprint Goals
 * [Sprint 1](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-1)
 * [Sprint 2](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-2)
