@@ -18,8 +18,7 @@ In this sprint, we finally integrated a database into our application! See full 
 ***
 
 ## Map API
-
-[temp link](https://github.com/cs-utulsa/Start-TU-App/wiki/Map-API)
+We also integrated a Map API into our app. See full details [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Map-API)
 
 *** 
 
