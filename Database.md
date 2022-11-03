@@ -4,6 +4,8 @@ We used Expo's integration with SQLite to interact the app with a local database
 
 The entities _location_ and _person_ were implemented from our entity relationship diagram here. Both of the entities were implemented in JavaScript classes with an SQLite web database as the main class attribute, which references the local database. The entities included methods for creating, dropping, inserting, and querying the tables. 
 
+***
+
 # Location
   ## Description:
   This class means high-level methods for interacting with the table that represents _location_ entities from our entity relationship diagram.
@@ -20,6 +22,7 @@ The entities _location_ and _person_ were implemented from our entity relationsh
   - ### async queryAllAttributes:
   
 
+***
 
 # Person
   ## Description:
