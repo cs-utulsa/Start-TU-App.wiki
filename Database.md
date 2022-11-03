@@ -6,5 +6,10 @@ The entities _location_ and _person_ were implemented from our entity relationsh
 
 # Location:
   ## Description:
+     This class means high-level methods for interacting with the table that represents _Location_ entities from our entity relationship diagram.
+
+  ## Attributes:
+
+  ## Methods: 
   
 
