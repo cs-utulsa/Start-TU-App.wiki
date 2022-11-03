@@ -8,4 +8,4 @@ Last sprint one of our team members made a mockup of what we wanted the app to l
 
 ## Design Realization
 As mentioned above, our mock up from last sprint was very basic, but with our MVP we tried our hardest to make it a reality and we did a very good job. For now, we have only implemented the main page, and the info-sidebar does not exist yet, but with it has shown that we are able to develop legitimate components that work well together. See both the mockup and our MVP below.
-[](https://raw.githubusercontent.com/cs-utulsa/Start-TU-App/main/images/MVP.png) [](https://raw.githubusercontent.com/cs-utulsa/Start-TU-App/main/images/MOckup.png)
+[test](https://raw.githubusercontent.com/cs-utulsa/Start-TU-App/main/images/MVP.png) [test](https://raw.githubusercontent.com/cs-utulsa/Start-TU-App/main/images/MOckup.png)
