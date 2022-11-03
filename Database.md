@@ -2,7 +2,7 @@ For our MVP, we decided that the application needed to a sign-in page and Google
 
 We used Expo's integration with SQLite to interact the app with a local database in Expo's FileSystem. 
 
-The entities _location_ and _person_ were implemented from our entity relationship diagram here. Both of the entities were implemented in JavaScript classes with an SQLite web database as the main class attribute, which references the local database. The entities included methods for creating, dropping, inserting, and querying the tables. 
+The entities _location_ and _person_ were implemented from our entity relationship diagram [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Database-Specification). Both of the entities were implemented in JavaScript classes with an SQLite web database as the main class attribute, which references the local database. The entities included methods for creating, dropping, inserting, and querying the tables. 
 
 ***
 
