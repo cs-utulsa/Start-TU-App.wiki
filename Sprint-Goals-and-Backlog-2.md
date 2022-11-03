@@ -8,7 +8,7 @@ Unlike last sprint, we did not find the need to add tasks halfway through the sp
 
 Below is our burn-down chart for this sprint, as with last time, we were not able to get all of our tasks done. Populating the database is going to take more time than we thought as while we have gathered a large amount of building data, we aren't sure exactly what we want. Also, Map Navigation is a task for later because there aren't inherently right choices for what API we should use, and it might not take the same form that we initially expected
 
-![](https://raw.githubusercontent.com/cs-utulsa/Start-TU-App/main/images/Sprint%201%20burndown.png)
+![](https://raw.githubusercontent.com/cs-utulsa/Start-TU-App/main/images/Burndown%20Sprint%202.png)
 
 ## Sprint Retrospective
 This was the first Agile-style Sprint that many of our team members had done, and the others still didn't have a ton of experience with this style of teamwork and development under their belts. As such, there were some things that went well and some things that didn't as is to be expected.
