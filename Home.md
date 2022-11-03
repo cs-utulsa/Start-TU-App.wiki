@@ -4,8 +4,6 @@
 1. [Product Vision](#product-vision)
 2. [Hardware and Software](#hardware-and-software)
 3. [Sprint Goals](#sprint-goals)
-   * [Sprint 1](#sprint-1)
-   * [Sprint 2](#sprint-2)
 4. [Team Members](#team-members)
 
 ## Product Vision
