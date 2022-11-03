@@ -6,12 +6,33 @@ The entities _location_ and _person_ were implemented from our entity relationsh
 
 # Location
   ## Description:
-  This class means high-level methods for interacting with the table that represents _Location_ entities from our entity relationship diagram.
+  This class means high-level methods for interacting with the table that represents _location_ entities from our entity relationship diagram.
 
   ## Attributes:
   - ### DB: SQLite.WebSQLDatabase
       - This is a reference to the local database on Expo's FileSystem. 
 
   ## Methods: 
+  - ### constructor:
+  - ### createLocationTable:
+  - ### dropLocationTable
+  - ### insertLocationIntoLocationTable:
+  - ### async queryAllAttributes:
   
+
+
+# Person
+  ## Description:
+  This class means high-level methods for interacting with the table that represents _person_ entities from our entity relationship diagram.
+
+  ## Attributes:
+  - ### DB: SQLite.WebSQLDatabase
+      - This is a reference to the local database on Expo's FileSystem. 
+
+  ## Methods: 
+  - ### constructor:
+  - ### createPersonTable:
+  - ### dropPersonTable
+  - ### insertPersonIntoPersonTable:
+  - ### async queryAllAttributes:
 
