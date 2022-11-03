@@ -1,1 +1,2 @@
-Herro
+For our MVP, we decided that the application needed to a sign-in page and Google Map View. For the sign-in page, the user is intended to use their TU email with their name and a password to sign into the app. For the Google Map View, the user needs to be able to view different locations around campus, which will be marked with Google Maps markers. To integrate these features into the app, there needs to be a database, which for the MVP, stores the information that is needed by the Google Maps API and sign-in page. 
+
