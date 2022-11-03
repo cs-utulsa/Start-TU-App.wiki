@@ -25,7 +25,8 @@ We also integrated a Map API into our app. See full details [here](https://githu
 ## UI
 We did a lot of UI during this sprint as well, mainly focusing on the sign-in page and the general look of the application. More details [here](https://github.com/cs-utulsa/Start-TU-App/wiki/UI).
 
-
+## MVP
+The main task of this sprint was the Minimum Viable Product of our project, and we were able to create something we are both proud of and want to iterate on even more. Find out more about the goals for out MVP, and what we have planned next [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Map-API)
 
 
 
