@@ -1,6 +1,6 @@
 ## Minimum Viable Product
 The Minimum Viable Product (MVP) is the absolute most bare bones implementation of whatever product a given project is working on. Early on we decided that the most important part of our product would be a cohesive and easy-on-the-eyes GUI and a map of the campus. Particularly, we understood from the get go that map interactivity would be the major part of our project, so our MVP really just needed a map that we could start with, and some buttons/options to further modularize our app.
 
-Both of those requirements we basically blew out of the water, we were able to 
+Both of those requirements we basically blew out of the water, we were able to actually add some pins to the map that would go on to designate buildings/relevant locations on the map. Not only that, but we implemented some tags that were searchable allowing you to specify what types of pins you would want to see. We also shored up our Database integration and added a mini login page that would later be used with TU accounts, but neither of those are actually in the MVP itself, just a step towards our later iteration. The training wheels on our bike that will eventually be a motorcycle.
 
 <img src="https://raw.githubusercontent.com/cs-utulsa/Start-TU-App/main/images/MVP.png" width="300" height="600" />
