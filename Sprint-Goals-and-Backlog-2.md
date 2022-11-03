@@ -1,12 +1,12 @@
-This is the wiki page for Sprint 2, you can find the GitHub Project for Sprint 2 [here](https://github.com/cs-utulsa/Start-TU-App)
+This is the wiki page for Sprint 2, you can find the GitHub Project for Sprint 2 [here](https://github.com/orgs/cs-utulsa/projects/2)
 
-## Sprint Goal: A Framework to Build Upon
+## Sprint Goal: MVP
 During this sprint, our main goal was to implement all the components that are necessary for a MVP discussed in sprint 1. A few examples such as making an easy and clean interface that can interactively show information about places around campus. A framework for pane switching within the app in order to pave the way for future additions of capability. We also want to have a designated Sign In Page, even if account login is not supported (yet). Finally, we want to have a populated database that works locally with the app storing building information. 
 
 ## Sprint Backlog
-We started with a myriad of tasks based around our Sprint Goal, all able to be seen in the project linked above. Later down the line, we realized that we needed more tasks surrounding this GitHub wiki, so we added more tasks related to the end of Sprint Presentation, as well as the Architecture Diagram and Review itself, as we hadn't really taken those into account yet.
+Unlike last sprint, we did not find the need to add tasks halfway through the sprint, finding the tasks we set to be helpful and effective at making progress in small chunks. We were satisfied with our actual MVP by around two days before the sprint was over, and everything after that was extra stuff that we are glad we finished but was not strictly necessary.
 
-Below is our burn-down chart for this sprint, as is evident, we were not able to get all of our tasks done, as the implementation of SQLite was a bit more time-consuming than originally thought and didn't fit into the timeframe we had. That being said, there was a total of 28 Points allocated to our various tasks based on assumptions of time and effort needed, and we were able to complete 25 of them. For our first sprint, that isn't too bad. The spike in required work near the end was us adding several tasks for the end of the sprint presentation. Fortunately, we were able to delegate tasks and get them all done.
+Below is our burn-down chart for this sprint, as with last time, we were not able to get all of our tasks done. Populating the database is going to take more time than we thought as while we have gathered a large amount of building data, we aren't sure exactly what we want. Also, Map Navigation is a task for later because there aren't inherently right choices for what API we should use, and it might not take the same form that we initially expected
 
 ![](https://raw.githubusercontent.com/cs-utulsa/Start-TU-App/main/images/Sprint%201%20burndown.png)
 
