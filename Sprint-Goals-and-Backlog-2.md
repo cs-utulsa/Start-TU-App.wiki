@@ -2,4 +2,4 @@ During this sprint, our main goal was to implement all the components that are n
 
 ***
 
-# Sprint Backlog
+## Sprint Backlog
