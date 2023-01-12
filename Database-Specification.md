@@ -7,7 +7,7 @@ General Features:
 - Store a list of building attributes 
 
 Use requirements: 
-- Store a list of classes, building locations, and times 
+- Store a list of classes, building locations, and times with associated locations (https://www.geocod.io/upload/)
 - Store user profile attributes (name, major, profile picture, etc.) 
 - Store the clubs that a user is associated with. 
 - Sync with the primary system for updates. 
