@@ -3,7 +3,7 @@
 2. [Point-to-Point](#Point-to-Point)
 3. [Calendar](#Calendar)
 4. [Aesthetics](#Aesthetics)
-5. [Event Display](#Event Display)
+5. [Event Display](#Event-Display)
 
 
 ## Refactoring 
