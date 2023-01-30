@@ -18,22 +18,22 @@ We decided to change some file settings, find out more [here](https://github.com
 ***
 
 ## Point-to-Point
-[here](https://github.com/cs-utulsa/Start-TU-App/wiki/Point-to-Point-Navigation)
+We finally added the point-to-point functionality! find out more [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Point-to-Point-Navigation).
 
 ***
 
 ## Calendar
-[here](https://github.com/cs-utulsa/Start-TU-App/wiki/Calendar)
+Added a calendar system, find out more [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Calendar).
 
 *** 
 
 ## Aesthetics
-[here](https://github.com/cs-utulsa/Start-TU-App/wiki/Aesthetics)
+Small visual updates, details [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Aesthetics).
 
 ***
 
 ## Event Display
-[here](https://github.com/cs-utulsa/Start-TU-App/wiki/Event-display)
+Add functionality for event display on map, find out more [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Event-display).
 
 
 
