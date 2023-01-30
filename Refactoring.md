@@ -2,3 +2,4 @@ As discussed in previous sprints, it is new to all of our members to use expoGO,
 
 ![](https://github.com/cs-utulsa/Start-TU-App/blob/f077b72960f18474ff51be005990d9a09e3725ea/images/refactoring.png)
 
+This has since made editing and adding related code much easier for us, and different members can work individually without having to wait another member's commit conflict etc.
