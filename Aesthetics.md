@@ -2,4 +2,6 @@ We added more visually pleasing updates in the sprint. A big one was in the prev
 ![](https://github.com/cs-utulsa/Start-TU-App/blob/57dabb430b9b8dbd813fb9ede43316c36f83af5d/images/ase1.png)
 
 Next up, we also added a button on the building on the map that has an event that day. 
+
+
 ![](https://github.com/cs-utulsa/Start-TU-App/blob/57dabb430b9b8dbd813fb9ede43316c36f83af5d/images/ase2.png)
