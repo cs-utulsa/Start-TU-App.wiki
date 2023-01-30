@@ -1,10 +1,16 @@
 # Table Of Contents
-1. [Refactoring](#refactoring)
-2. [Point-to-Point](#Point-to-Point)
-3. [Calendar](#Calendar)
-4. [Aesthetics](#Aesthetics)
-5. [Event Display](#Event-Display)
+1. [Overview](#overview)
+2. [Refactoring](#refactoring)
+3. [Point-to-Point](#Point-to-Point)
+4. [Calendar](#Calendar)
+5. [Aesthetics](#Aesthetics)
+6. [Event Display](#Event-Display)
 
+
+## Overview
+This is our first Sprint of three for this semester. (Continuation of last semester, would be Sprint 4)
+
+During this sprint, our main goal was to enhance what we had finished last semester. Add more functionality, and overall improvements. 
 
 ## Refactoring 
 [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Refactoring)
