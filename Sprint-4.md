@@ -13,7 +13,7 @@ This is our first Sprint of three for this semester. (Continuation of last semes
 During this sprint, our main goal was to enhance what we had finished last semester. Add more functionality, and overall improvements. 
 
 ## Refactoring 
-We decided to change some file settings, find out more [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Refactoring)
+We decided to change some file settings, find out more [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Refactoring).
 
 ***
 
