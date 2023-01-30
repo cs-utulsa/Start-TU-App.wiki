@@ -4,7 +4,6 @@
 3. [Point-to-Point](#Point-to-Point)
 4. [Calendar](#Calendar)
 5. [Aesthetics](#Aesthetics)
-6. [Event Display](#Event-Display)
 
 
 ## Overview
@@ -29,13 +28,6 @@ Added a calendar system, find out more [here](https://github.com/cs-utulsa/Start
 
 ## Aesthetics
 Small visual updates, details [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Aesthetics).
-
-***
-
-## Event Display
-Add functionality for event display on map, find out more [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Event-display).
-
-
 
 
 
