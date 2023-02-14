@@ -92,7 +92,7 @@ The user navigates to the
 ### Testing and Requirements Covered
 
 
-## Test #10 - Bobby
+## Test #10 - Andres
 ### Purpose 
 
 ### Setup 
@@ -122,7 +122,7 @@ The user navigates to the
 ### Testing and Requirements Covered
 
 
-## Test #13 - Andres
+## Test #13 - Sam
 ### Purpose 
 
 ### Setup 
@@ -152,7 +152,7 @@ The user navigates to the
 ### Testing and Requirements Covered
 
 
-## Test #16 - Sam
+## Test #16 - Luke
 ### Purpose 
 
 ### Setup 
@@ -162,7 +162,7 @@ The user navigates to the
 ### Testing and Requirements Covered
 
 
-## Test #17
+## Test #17 - Luke
 ### Purpose 
 
 ### Setup 
@@ -172,7 +172,7 @@ The user navigates to the
 ### Testing and Requirements Covered
 
 
-## Test #17
+## Test #18 - Luke
 ### Purpose 
 
 ### Setup 
@@ -182,7 +182,17 @@ The user navigates to the
 ### Testing and Requirements Covered
 
 
-## Test #17
+# Integration Testing
+## Integration Test #1
+### Purpose 
+
+### Setup 
+
+### Inputs and Expected Outputs
+
+### Testing and Requirements Covered
+
+## Integration Test #2
 ### Purpose 
 
 ### Setup 
