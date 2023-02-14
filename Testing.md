@@ -207,7 +207,7 @@
 # Integration Testing
 ## TEST #1
 ### Purpose 
-    Ensure that the location table from the database is accessible to the user by the tag search bar.
+    - Ensure that the location table from the database is accessible to the user by the tag search bar.
 
 ### Setup 
 
@@ -217,6 +217,7 @@
 
 ## TEST #2
 ### Purpose 
+   - Ensure that the event table from the database is accessible to the user by the event form.
 
 ### Setup 
 
