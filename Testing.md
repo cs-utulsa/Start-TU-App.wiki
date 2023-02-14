@@ -1,6 +1,7 @@
 # Unit Testing 
 
-## Test #1 - Jason
+# Jason
+## Test #1
 ### Purpose 
 - The map pane produces responsive navigation when the user provides touch input
 
@@ -13,7 +14,7 @@
 ### Testing and Requirements Covered
 
 
-## Test #2 - Jason
+## Test #2
 ### Purpose 
 - The user provides touch input to zoom into the map pane, and the interface responds accordingly. 
 
@@ -26,7 +27,7 @@
 ### Testing and Requirements Covered
 
 
-## Test #3 - Jason
+## Test #3
 ### Purpose 
 - The user provides touch input to zoom out of the map pane, and the interface responds accordingly. 
 
@@ -38,8 +39,8 @@
 
 ### Testing and Requirements Covered
 
-
-## Test #4 - Ben
+# Ben
+## Test #1
 ### Purpose 
 - The overlays for the buildings appear when a user selects a building.
 
@@ -50,7 +51,7 @@
 ### Testing and Requirements Covered
 
 
-## Test #5 - Ben 
+## Test #2
 ### Purpose 
 - The overlays for the buildings disappear selects an area outside of the overlay. 
 
@@ -61,7 +62,7 @@
 ### Testing and Requirements Covered
 
 
-## Test #6 - Ben 
+## Test #3
 ### Purpose 
 
 ### Setup 
@@ -71,7 +72,8 @@
 ### Testing and Requirements Covered
 
 
-## Test #7 - Bobby
+# Bobby
+## Test #1
 ### Purpose 
 
 ### Setup 
@@ -91,7 +93,7 @@
 ### Testing and Requirements Covered
 
 
-## Test #9 - Bobby
+## Test #2
 ### Purpose 
 
 ### Setup 
@@ -101,7 +103,7 @@
 ### Testing and Requirements Covered
 
 
-## Test #10 - Andres
+## Test #3
 ### Purpose 
 
 ### Setup 
@@ -111,7 +113,8 @@
 ### Testing and Requirements Covered
 
 
-## Test #11 - Andres
+# Andres
+## Test #1
 ### Purpose 
 
 ### Setup 
@@ -121,7 +124,7 @@
 ### Testing and Requirements Covered
 
 
-## Test #12 - Andres
+## Test #2
 ### Purpose 
 
 ### Setup 
@@ -131,7 +134,7 @@
 ### Testing and Requirements Covered
 
 
-## Test #13 - Sam
+## Test #3
 ### Purpose 
 
 ### Setup 
@@ -141,7 +144,8 @@
 ### Testing and Requirements Covered
 
 
-## Test #14 - Sam
+# Sam
+## Test #1
 ### Purpose 
 
 ### Setup 
@@ -151,7 +155,26 @@
 ### Testing and Requirements Covered
 
 
-## Test #15 - Sam
+## Test #2
+### Purpose 
+
+### Setup 
+
+### Inputs and Expected Outputs
+
+### Testing and Requirements Covered
+
+## Test #3
+### Purpose 
+
+### Setup 
+
+### Inputs and Expected Outputs
+
+### Testing and Requirements Covered
+
+# Luke
+## Test #1
 ### Purpose 
 
 ### Setup 
@@ -161,7 +184,7 @@
 ### Testing and Requirements Covered
 
 
-## Test #16 - Luke
+## Test #2
 ### Purpose 
 
 ### Setup 
@@ -171,17 +194,7 @@
 ### Testing and Requirements Covered
 
 
-## Test #17 - Luke
-### Purpose 
-
-### Setup 
-
-### Inputs and Expected Outputs
-
-### Testing and Requirements Covered
-
-
-## Test #18 - Luke
+## Test #3
 ### Purpose 
 
 ### Setup 
