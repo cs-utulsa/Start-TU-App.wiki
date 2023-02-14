@@ -207,6 +207,7 @@
 # Integration Testing
 ## TEST #1
 ### Purpose 
+    Ensure that the location table from the database is accessible to the user by the tag search bar.
 
 ### Setup 
 
