@@ -21,6 +21,7 @@ We plan to have a total of 3 sprints this semester, find more details about each
 * [Sprint 1](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-1)
 * [Sprint 2](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-2)
 * [Sprint 4](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-4)
+* [Sprint 5](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-5)
 
 ***
 
