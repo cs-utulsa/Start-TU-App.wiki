@@ -5,7 +5,7 @@ This is our second Spring of the second semester, our fifth overall. The main go
 One thing we realized we needed was to go over our overall product backlog, so we created and maintained an overall GitHub Project that can be found [here](https://github.com/orgs/cs-utulsa/projects/30). Most of the stuff on there was pretty basic, but there are some high priority items that we are really hoping to get done early next sprint.
 
 ## Sprint Goals and Backlog
-As for the tasks for this sprint in particular, everything got a bit messed up with the snow week, we delegated tasks to everyone to work on and got a lot of them done. We have a GitHub Project specifically for this sprint that can be found [here](https://github.com/orgs/cs-utulsa/projects/32). The burndown chart for this sprint can be found below. ![](https://github.com/cs-utulsa/Start-TU-App/blob/main/images/Burndown5.png?raw=true)
+As for the tasks for this sprint in particular, everything got a bit messed up with the snow week, we delegated tasks to everyone to work on and got a lot of them done. We have a GitHub Project specifically for this sprint that can be found [here](https://github.com/orgs/cs-utulsa/projects/32). The burndown chart for this sprint can be found below. ![](https://github.com/cs-utulsa/Start-TU-App/blob/main/images/BurndownChart5.png?raw=true)
 
 ## User Stories
 We also realized we needed to update our User Stories and make them more visible in our wiki. We have made a page specifically for our User Stories that can be found [here](https://github.com/cs-utulsa/Start-TU-App/wiki/User-Stories) and have both included our old User Stories as well as added some new ones for our newer features.
