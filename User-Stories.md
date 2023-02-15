@@ -1,4 +1,24 @@
-- As a freshman on campus, I want to see all of the Dining options on campus
+- As a visitor to campus, I want to know the best route to take from one point on campus to another
+  - Given: I want to navigate from one point to another
+  - And: I am on the StartTU map page
+  - Then: I hold down on the map where I am, then hold down on the map where I am going, to see the quickest route between the two
+
+- As a student on campus, I want to see information about an upcoming event based on where it occurs so that I can schedule my commute
+  - Given: I want to see info about where an event is being held
+  - And: I am on the StartTU map page
+  - Then: I locate the event on the map and click it's icon to bring up it's information
+
+- As a student on campus, I want to see information about an upcoming event based on when it occurs so that I can schedule my evening
+  - Given: I want to see info about when an event starts
+  - And: I am on the StartTU map page
+  - Then: I click on the calendar button, then find the event's name on the calendar, then click it to see information
+
+- As a freshman on campus, I want to look at classes I am enrolled in and their locations so that I know where to go
+  - Given: I want to see where my classes are located
+  - And: I am on the StartTU map page
+  - Then: I click the search bar and enter 'My Classes' as my search tag
+
+- As a freshman on campus, I want to see all of the Dining options on campus so that I know where I can get food
   - Given: I want to see which buildings have food
   - And: I am on the StartTU map page
   - Then: I click the search bar and enter 'Dining' as my search tag
