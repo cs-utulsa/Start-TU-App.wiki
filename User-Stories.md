@@ -1,3 +1,8 @@
+- As a freshman on campus, I want to see all of the Dining options on campus
+  - Given: I want to see which buildings have food
+  - And: I am on the StartTU map page
+  - Then: I click the search bar and enter 'Dining' as my search tag
+
 - As a student/facilitator, I want to log into my Start TU account
   - Given: I want to log into my Start TU account
   - And: I want to look info on my class as a student
