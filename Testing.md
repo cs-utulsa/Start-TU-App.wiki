@@ -265,7 +265,6 @@ Requirements Specification
    - Enter 'all'
    - Enter 'ENS'
    - Enter 'A&S'
-   - Enter 'Housing'
    - Enter ''
    - Enter 'Invalid' 
 
@@ -281,6 +280,13 @@ Requirements Specification
 
 
 ### Testing and Requirements Covered
+   1. Test the search bar with a tag that displays all of the pins
+   2. Test the search bar with a tag that displays a subset of the pins
+   3. Test the search bar with no tag
+   4. Test the search bar with a word tag that's not in the database
+   5. Test the search bar with a numerical tag
+   6. Test the search bar with a tag that includes special characters.
+
 
 ## TEST #2
 ### Purpose 
