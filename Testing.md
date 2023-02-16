@@ -130,6 +130,7 @@
 # Andres
 ## TEST #1
 ### Purpose 
+- 
 
 ### Setup 
 
@@ -194,30 +195,37 @@
 # Luke
 ## TEST #1
 ### Purpose 
+- The user is able to initialize a route in the navigation tab.
 
 ### Setup 
+- The test begins in the navigation tab with a building selected.
 
 ### Inputs and Expected Outputs
+- The tester selects the directions option, and the app should produce a route. 
 
 ### Testing and Requirements Covered
-
 
 ## TEST #2
 ### Purpose 
+- The user is able to a route originating from their current location. 
 
 ### Setup 
+- The user enables the location setting to allow for GPS integration with the app in iOS and creates a route.
 
 ### Inputs and Expected Outputs
+- The tester selects a route and ensures that the app is able to recognize the current location. 
 
 ### Testing and Requirements Covered
 
-
 ## TEST #3
 ### Purpose 
+- Determine whether the app is able to recognize the user's location accurately. 
 
 ### Setup 
+- Enable location services and select the navigation pane. 
 
 ### Inputs and Expected Outputs
+- The tester walks around campus while the app is open and the app should return an accurate view of the location. 
 
 ### Testing and Requirements Covered
 
