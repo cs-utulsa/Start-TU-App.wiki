@@ -252,8 +252,29 @@ Requirements Specification
 - Ensure that the location table from the database is accessible to the user by the tag search bar.
 
 ### Setup 
-- None
+- Create the location table:
+  Attributes: Name, Description, Latitude, Longitude
+- Create the location tag table:
+  Attributes: Tag, FK(Location_Name) References location(Name)
+
 ### Inputs and Expected Outputs
+   - Enter 'all'
+   - Enter 'ENS'
+   - Enter 'A&S'
+   - Enter 'Housing'
+   - Enter ''
+   - Enter 'Invalid' 
+
+### Expected Outputs
+   - The map will display all pins
+   - The map will display pins associated with the engineering college only
+   - The map will display pins associated with the arts & science college only
+   - The map will display pins associated with housing only
+   - The map will not display pins
+   - The map will not display pins
+
+### Actual Outputs
+
 
 ### Testing and Requirements Covered
 
@@ -262,7 +283,7 @@ Requirements Specification
 - Ensure that the event table from the database is accessible to the user by the event form.
 
 ### Setup 
-- None
+- Initialize the event table in the database
 ### Inputs and Expected Outputs
 
 ### Testing and Requirements Covered
