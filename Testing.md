@@ -247,29 +247,34 @@ Requirements Specification
 ***
 
 # Integration Testing
+### Database Testing Requirements - Location Table
+   1. Input the 'all' tag to the search bar
+   2. Input an collection of numbers to the search bar
+   3. Input an empty string to the search bar
+   4. Input a word tag that is not yet added to the database in the search bar
+   5. Input a valid tag that is in the database to the search bar
+   6. Input a valid tag with extraneous characters to the search bar
+   7. Add a tag to the database, then input that tag to the search bar
+
 ## TEST #1
 ### Purpose 
-- Ensure that the location table from the database is accessible to the user by the tag search bar.
+- Ensure that the location table from the database is accessible to the user by the tag search bar.\
+- Test that the location table of the database is fully functional within the app itself by way of the tag system
 
 ### Setup 
-- Create the location table:
+- Ensure pins are enabled (they aren't in the main branch because we are in the middle of switching systems)
 
-  Attributes: Name, Description, Latitude, Longitude
-- Create the location tag table:
+- Navigate to the Map Pane of the StartTU App
 
-  Attributes: Tag, FK(Location_Name) References location(Name)
-
-- Register a valid Google Maps API key
-
-- Navigate from the 'login' screen to the main screen, then to the map pane.
+- Click in the search bar and input various tags
 
 ### Inputs
    1. Enter 'all'
    2. Enter 'Ens'
    3. Enter ''
-   4. Enter 'Invalid' 
-   5. Enter '111'
-   6. Enter 'Ens?!'
+   4. Enter '111'
+   5. Enter 'Ens?!'
+   6. Enter 'dorm'
 
 ### Expected Outputs
    1. The map will display all pins
@@ -281,18 +286,39 @@ Requirements Specification
  
 
 ### Actual Outputs
+   1. The map displays all pins
+   2. The map displayed only pins related to the engineering college
+   3. The map did not display pins
+   4. The map did not display pins
+   5. The map did not display pins
+   6. The map did not display pins
 
+### Testing Requirements Covered:
+- 1 through 6
 
-### Testing Requirements
-   1. Test the search bar with a tag that displays all of the pins
-   2. Test the search bar with a tag that displays a subset of the pins
-   3. Test the search bar with no tag
-   4. Test the search bar with a word tag that's not in the database
-   5. Test the search bar with a numerical tag
-   6. Test the search bar with a tag with a substring that's a valid tag.
+## TEST #2
 
-### Tests Covered
-  - All six were covered and passed
+### Purpose
+- Test that editing the database actually propagates to the app itself via the tag system
+
+### Setup
+- Add the tag 'dorm' to the Location table of the Database under John Mabee Hall
+
+- Navigate to the Map Pane of the StartTU app
+
+- Click in the search bar and input the new tag
+
+### Inputs
+   1. Enter 'dorm'
+
+### Expected Outputs
+   1. The map will display the pin for John Mabee Hall only
+
+### Actual Outputs
+   1. The map displayed only the pin for John Mabee Hall
+
+### Testing Requirements Covered
+- 7
 
 
 ## TEST #2
