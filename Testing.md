@@ -49,8 +49,10 @@
 - The overlays for the buildings appear when a user selects a building.
 
 ### Setup 
+- The user navigates to the navigation pane. 
 
 ### Inputs and Expected Outputs
+- The tester provides touch input on a building on the map and the overlay will appear.  
 
 ### Testing and Requirements Covered
 
@@ -60,18 +62,23 @@
 - The overlays for the buildings disappear selects an area outside of the overlay. 
 
 ### Setup 
+- The tester selects one of the buildings on the navigation pane such that the overlay appears.
 
 ### Inputs and Expected Outputs
+- The tester provides touch input outside of the overlay and the overlay will disappear. 
 
 ### Testing and Requirements Covered
 
 
 ## TEST #3
 ### Purpose 
+- Determine whether the search feature is functional
 
 ### Setup 
+- Navigate to the map pane
 
 ### Inputs and Expected Outputs
+- The tester performs a search for one of the buildings and the requisite building is highlighted. 
 
 ### Testing and Requirements Covered
 
@@ -81,40 +88,39 @@
 # Bobby
 ## TEST #1
 ### Purpose 
+- The user is able to navigate to the schedule pane.
 
 ### Setup 
+- The home page of the app.
 
 ### Inputs and Expected Outputs
-
-### Testing and Requirements Covered
-
-
-## TEST #8 - Bobby
-### Purpose 
-
-### Setup 
-
-### Inputs and Expected Outputs
+- The user provides touch input on the schedule pane and the associated page appears. 
 
 ### Testing and Requirements Covered
 
 
 ## TEST #2
 ### Purpose 
+- The user is able to navigate to the map pane.
 
 ### Setup 
+- The home page of the app.
 
 ### Inputs and Expected Outputs
+- The user provides touch input on the map pane and the associated page appears. 
 
 ### Testing and Requirements Covered
 
 
 ## TEST #3
 ### Purpose 
+- The user is able to navigate to the map pane.
 
 ### Setup 
+- Any page of the app besides the map pane (homepage) 
 
 ### Inputs and Expected Outputs
+- The user provides touch input on the map pane and the associated page appears. 
 
 ### Testing and Requirements Covered
 
