@@ -263,9 +263,9 @@ Requirements Specification
 
 - Navigate from the 'login' screen to the main screen, then to the map pane.
 
-### Inputs and Expected Outputs
+### Inputs
    1. Enter 'all'
-   2. Enter 'ENS'
+   2. Enter 'Ens'
    3. Enter ''
    4. Enter 'Invalid' 
    5. Enter '111'
@@ -290,7 +290,7 @@ Requirements Specification
    5. Test the search bar with a numerical tag
 
 ### Tests Covered
-  - All six were covered and passsed
+  - All six were covered and passed
 
 
 ## TEST #2
