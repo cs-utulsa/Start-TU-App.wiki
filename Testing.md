@@ -109,7 +109,7 @@ Requirements Specification
 - The user provides touch input on the schedule pane and the associated page appears. 
 
 ### Testing and Requirements Covered
-
+- Requirement 2
 
 ## TEST #2
 ### Purpose 
@@ -122,7 +122,7 @@ Requirements Specification
 - The user provides touch input on the map pane and the associated page appears. 
 
 ### Testing and Requirements Covered
-
+- Requirement 2
 
 ## TEST #3
 ### Purpose 
@@ -135,7 +135,7 @@ Requirements Specification
 - The user provides touch input on the map pane and the associated page appears. 
 
 ### Testing and Requirements Covered
-
+- Requirement 2
 
 ***
 
