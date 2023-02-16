@@ -7,6 +7,9 @@ One thing we realized we needed was to go over our overall product backlog, so w
 ## Sprint Goals and Backlog
 As for the tasks for this sprint in particular, everything got a bit messed up with the snow week, we delegated tasks to everyone to work on and got a lot of them done. We have a GitHub Project specifically for this sprint that can be found [here](https://github.com/orgs/cs-utulsa/projects/32). The burndown chart for this sprint can be found below. ![](https://github.com/cs-utulsa/Start-TU-App/blob/main/images/BurndownChart5.png?raw=true)
 
+## GPS Location
+We were finally able to get pass the phone security for the app to get the current location of the user, and make it appear on the map and update based on location. However, we didn't have enough time to incorporate it on the navigation side, will complete on the next sprint.
+
 ## User Stories
 We also realized we needed to update our User Stories and make them more visible in our wiki. We have made a page specifically for our User Stories that can be found [here](https://github.com/cs-utulsa/Start-TU-App/wiki/User-Stories) and have both included our old User Stories as well as added some new ones for our newer features.
 
