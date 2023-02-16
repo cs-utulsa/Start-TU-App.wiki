@@ -8,6 +8,7 @@ Requirements Specification
 5. The Building Info Overlay disappears when the user touches the close button within the overlay
 6. The Building Info Overlay disappears when the user touches anywhere outside of the overlay
 7. The Map pane should render after the user 'signs in' via the login page
+8. The Blue dot that shows the users current location should always be accurate to a certain radius
 
 ***
 
@@ -201,22 +202,30 @@ Requirements Specification
 
 ## TEST #2
 ### Purpose 
-
+- Test the default rendering of the Map Pane after signing in via the login page
 
 ### Setup 
+- Navigate to the StartTU app's login page
+- Fill out the sign in form and click submit
 
 ### Inputs and Expected Outputs
+- Upon clicking the submit button, the login page disappears and the Map Pane renders
 
-### Testing and Requirements Covered
+### Testing Requirements Covered
+- Requirement 7
 
 ## TEST #3
 ### Purpose 
+- Test the GPS locating capabilities of the map by moving around campus
 
 ### Setup 
+- Navigate to the StartTU Map Pane and locate the blue dot that represents current location
 
 ### Inputs and Expected Outputs
+- The user should move away from their current location to another location at least 50 meters away and the blue dot will follow on the map
 
-### Testing and Requirements Covered
+### Testing Requirements Covered
+- Requirement 8
 
 ***
 
