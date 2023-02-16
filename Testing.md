@@ -264,28 +264,31 @@ Requirements Specification
 ### Inputs and Expected Outputs
    - Enter 'all'
    - Enter 'ENS'
-   - Enter 'A&S'
    - Enter ''
    - Enter 'Invalid' 
+   - Enter '111'
+   - Enter '?!'
 
 ### Expected Outputs
    - The map will display all pins
    - The map will display pins associated with the engineering college only
-   - The map will display pins associated with the arts & science college only
-   - The map will display pins associated with housing only
+   - The map will not display pins
+   - The map will not display pins
    - The map will not display pins
    - The map will not display pins
 
 ### Actual Outputs
 
 
-### Testing and Requirements Covered
+### Testing Requirements
    1. Test the search bar with a tag that displays all of the pins
    2. Test the search bar with a tag that displays a subset of the pins
    3. Test the search bar with no tag
    4. Test the search bar with a word tag that's not in the database
    5. Test the search bar with a numerical tag
-   6. Test the search bar with a tag that includes special characters.
+
+### Tests Covered
+  - All six were covered
 
 
 ## TEST #2
