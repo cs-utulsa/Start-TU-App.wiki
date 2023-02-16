@@ -16,8 +16,8 @@ As of right now, early stage of development, we currently use software/hardware 
 
 ***
 
-## Sprint Goals
-We plan to have a total of 3 sprints this semester, find more details about each sprint by clicking the links below! 
+## Individual Sprints
+We plan to have a total of 3 sprints last semester, and we are on our 2nd of this semester, find more details about each sprint by clicking the links below! 
 * [Sprint 1](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-1)
 * [Sprint 2](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-2)
 * [Sprint 4](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-4)
