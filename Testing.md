@@ -269,7 +269,7 @@ Requirements Specification
    3. Enter ''
    4. Enter 'Invalid' 
    5. Enter '111'
-   6. Enter '?!'
+   6. Enter 'Ens?!'
 
 ### Expected Outputs
    1. The map will display all pins
@@ -278,6 +278,7 @@ Requirements Specification
    4. The map will not display pins
    5. The map will not display pins
    6. The map will not display pins
+ 
 
 ### Actual Outputs
 
@@ -288,6 +289,7 @@ Requirements Specification
    3. Test the search bar with no tag
    4. Test the search bar with a word tag that's not in the database
    5. Test the search bar with a numerical tag
+   6. Test the search bar with a tag with a substring that's a valid tag.
 
 ### Tests Covered
   - All six were covered and passed
