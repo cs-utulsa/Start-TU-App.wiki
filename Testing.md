@@ -256,6 +256,12 @@ Requirements Specification
    6. Input a valid tag with extraneous characters to the search bar
    7. Add a tag to the database, then input that tag to the search bar
 
+### Database Testing Requirements - Event Table
+   1. Via the Add Event Form, input an event for the current day
+   2. Via the Add Event Form, input an event for the previous day
+   3. Via the Add Event Form, input an event for the following day
+   4. Via the Add Event Form, input an event for the following year
+
 ## TEST #1
 ### Purpose 
 - Ensure that the location table from the database is accessible to the user by the tag search bar.\
@@ -294,7 +300,7 @@ Requirements Specification
    6. The map did not display pins
 
 ### Testing Requirements Covered:
-- 1 through 6
+- Location Table Requirements 1 through 6
 
 ## TEST #2
 
@@ -318,15 +324,30 @@ Requirements Specification
    1. The map displayed only the pin for John Mabee Hall
 
 ### Testing Requirements Covered
-- 7
+- Location Table Requirement 7
 
 
-## TEST #2
+## TEST #3
 ### Purpose 
-- Ensure that the event table from the database is accessible to the user by the event form.
+- Test the input of new events from the app to the database via display in the calendar
 
 ### Setup 
-- Initialize the event table in the database
-### Inputs and Expected Outputs
+- Navigate to the Calendar Pane of the StartTU App
+- Touch the Plus Icon at the top of the screen to pull up the Add Event Form
+- Fill out the form with data for an imaginary event
+- Submit the form and navigate to the specific location on the Calendar
 
-### Testing and Requirements Covered
+### Inputs
+1. Event for the previous day
+2. Event for the current day
+3. Event for the following day
+4. Event for the following year
+
+### Expected Outputs
+1. The event appears on the calendar for the previous day
+2. The event appears on the calendar for the current day
+3. The event appears on the calendar for the following day
+4. After navigating to the following year on the calendar, the event appears
+
+### Testing Requirements Covered
+- Event Table Requirements 1 through 4
