@@ -253,8 +253,10 @@ Requirements Specification
 
 ### Setup 
 - Create the location table:
+
   Attributes: Name, Description, Latitude, Longitude
 - Create the location tag table:
+
   Attributes: Tag, FK(Location_Name) References location(Name)
 
 ### Inputs and Expected Outputs
