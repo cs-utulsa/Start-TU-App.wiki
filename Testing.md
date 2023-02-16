@@ -1,5 +1,9 @@
 # Unit Testing 
 
+Requirements Specification
+1. The map should render correctly in the navigation tab.
+2. The UI interface should navigate to the correct tabs. 
+
 ***
 
 # Jason
@@ -130,31 +134,38 @@
 # Andres
 ## TEST #1
 ### Purpose 
-- 
+- To determine whether the building markers render in the map.
 
 ### Setup 
+- Navigation Tab
 
 ### Inputs and Expected Outputs
+- When the user selects the navigation tab, the building markers should appear.
 
 ### Testing and Requirements Covered
 
 
 ## TEST #2
 ### Purpose 
+- Determine whether the building markers accurately represent the location of buildings.
 
 ### Setup 
+- Navigate to the map pane.
 
 ### Inputs and Expected Outputs
+- The tester views the navigation tab and verifies the accuracy of the placements. 
 
 ### Testing and Requirements Covered
 
-
 ## TEST #3
 ### Purpose 
+- Determine whether the calendar pane renders. 
 
 ### Setup 
+- Homepage
 
 ### Inputs and Expected Outputs
+- The user provides touch input to navigate to the calendar pane and the pane appears. 
 
 ### Testing and Requirements Covered
 
@@ -164,10 +175,13 @@
 # Sam
 ## TEST #1
 ### Purpose 
+- Ensure the login page is functional.
 
 ### Setup 
+- Open the app from the iOS home screen.
 
 ### Inputs and Expected Outputs
+- The tester opens the app and expects the login screen to appear. 
 
 ### Testing and Requirements Covered
 
@@ -235,20 +249,20 @@
 # Integration Testing
 ## TEST #1
 ### Purpose 
-   - Ensure that the location table from the database is accessible to the user by the tag search bar.
+- Ensure that the location table from the database is accessible to the user by the tag search bar.
 
 ### Setup 
-
+- None
 ### Inputs and Expected Outputs
 
 ### Testing and Requirements Covered
 
 ## TEST #2
 ### Purpose 
-   - Ensure that the event table from the database is accessible to the user by the event form.
+- Ensure that the event table from the database is accessible to the user by the event form.
 
 ### Setup 
-
+- None
 ### Inputs and Expected Outputs
 
 ### Testing and Requirements Covered
