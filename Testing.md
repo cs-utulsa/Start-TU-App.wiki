@@ -259,6 +259,8 @@ Requirements Specification
 
   Attributes: Tag, FK(Location_Name) References location(Name)
 
+- Register a valid Google Maps API key
+
 ### Inputs and Expected Outputs
    - Enter 'all'
    - Enter 'ENS'
