@@ -264,20 +264,20 @@ Requirements Specification
 - Navigate from the 'login' screen to the main screen, then to the map pane.
 
 ### Inputs and Expected Outputs
-   - Enter 'all'
-   - Enter 'ENS'
-   - Enter ''
-   - Enter 'Invalid' 
-   - Enter '111'
-   - Enter '?!'
+   1. Enter 'all'
+   2. Enter 'ENS'
+   3. Enter ''
+   4. Enter 'Invalid' 
+   5. Enter '111'
+   6. Enter '?!'
 
 ### Expected Outputs
-   - The map will display all pins
-   - The map will display pins associated with the engineering college only
-   - The map will not display pins
-   - The map will not display pins
-   - The map will not display pins
-   - The map will not display pins
+   1. The map will display all pins
+   2. The map will display pins associated with the engineering college only
+   3. The map will not display pins
+   4. The map will not display pins
+   5. The map will not display pins
+   6. The map will not display pins
 
 ### Actual Outputs
 
@@ -290,7 +290,7 @@ Requirements Specification
    5. Test the search bar with a numerical tag
 
 ### Tests Covered
-  - All six were covered
+  - All six were covered and passsed
 
 
 ## TEST #2
