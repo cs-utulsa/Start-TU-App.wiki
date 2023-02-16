@@ -3,6 +3,11 @@
 Requirements Specification
 1. The map should render correctly in the navigation tab.
 2. The UI interface should navigate to the correct tabs. 
+3. The login page should render upon first opening the app
+4. The Building Info Overlay appears when the user selects a building
+5. The Building Info Overlay disappears when the user touches the close button within the overlay
+6. The Building Info Overlay disappears when the user touches anywhere outside of the overlay
+7. The Map pane should render after the user 'signs in' via the login page
 
 ***
 
@@ -58,12 +63,12 @@ Requirements Specification
 ### Inputs and Expected Outputs
 - The tester provides touch input on a building on the map and the overlay will appear.  
 
-### Testing and Requirements Covered
-
+### Testing Requirements Covered
+- Requirement 4
 
 ## TEST #2
 ### Purpose 
-- The overlays for the buildings disappear selects an area outside of the overlay. 
+- The overlays for the buildings disappear when the user selects an area outside of the overlay. 
 
 ### Setup 
 - The tester selects one of the buildings on the navigation pane such that the overlay appears.
@@ -71,20 +76,22 @@ Requirements Specification
 ### Inputs and Expected Outputs
 - The tester provides touch input outside of the overlay and the overlay will disappear. 
 
-### Testing and Requirements Covered
+### Testing Requirements Covered
+- Requirement 6
 
 
 ## TEST #3
 ### Purpose 
-- Determine whether the search feature is functional
+- The overlay for the buildings disappears when the user touches the Close button within the overlay
 
 ### Setup 
-- Navigate to the map pane
+- Navigate to the map pane and select a building
 
 ### Inputs and Expected Outputs
-- The tester performs a search for one of the buildings and the requisite building is highlighted. 
+- The tester performs touches the Close button within the overlay and the overlay then disappears 
 
-### Testing and Requirements Covered
+### Testing Requirements Covered
+- Requirement 5
 
 
 ***
@@ -175,19 +182,26 @@ Requirements Specification
 # Sam
 ## TEST #1
 ### Purpose 
-- Ensure the login page is functional.
+- Test the appearance of the login screen immediately upon opening the app
 
 ### Setup 
 - Open the app from the iOS home screen.
 
-### Inputs and Expected Outputs
-- The tester opens the app and expects the login screen to appear. 
+### Inputs
+- The tester clicks on the Expo Go app (while the server is running). 
+
+### Expected Outputs
+- The login page appears asking for username and password
+
+### Actual Outputs
+- The login page rendered and prompted the user for input
 
 ### Testing and Requirements Covered
-
+- Requirement 3
 
 ## TEST #2
 ### Purpose 
+
 
 ### Setup 
 
