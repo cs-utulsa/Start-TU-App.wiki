@@ -9,11 +9,11 @@ TBA
 TBA
 
 
-## GPS Location
+## Email Pane
 TBA
 
 
-## User Stories
+## Updated Tag System
 TBA
 
 
