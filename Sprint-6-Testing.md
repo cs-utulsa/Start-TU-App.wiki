@@ -1,16 +1,3 @@
-Requirements Specification
-
-    The map should render correctly in the navigation tab.
-    The UI interface should navigate to the correct tabs.
-    The login page should render upon first opening the app
-    The Building Info Overlay appears when the user selects a building
-    The Building Info Overlay disappears when the user touches the close button within the overlay
-    The Building Info Overlay disappears when the user touches anywhere outside of the overlay
-    The Map pane should render after the user 'signs in' via the login page
-    The Blue dot that shows the users current location should always be accurate to a certain radius
-
-***
-
 # Jason
 ## TEST #1
 ### Purpose 
@@ -34,7 +21,6 @@ Requirements Specification
 
 ### Inputs and Expected Outputs
 -   The tester walks off campus to provide GPS input to ensure that the app fulfills the requisite error handling.
-Requirements Fulfilled
 
 ### Testing and Requirements Covered
 
@@ -64,9 +50,6 @@ Requirements Fulfilled
 ### Inputs and Expected Outputs
 - The tester navigates to the Harvey pane from the navbar and expects that the classes are correct for each user.
 
-### Testing Requirements Covered
-- Requirement 4
-
 ## TEST #2
 ### Purpose 
 - Tag filters are correct for each building.
@@ -77,9 +60,6 @@ Requirements Fulfilled
 ### Inputs and Expected Outputs
 - The user inputs a specific tag for one of the building categories (i.e. engineering) and the app will return a set of buildings.
 
-### Testing Requirements Covered
-- Requirement 6
-
 ## TEST #3
 ### Purpose 
 - Tag filtering renders the correct buildings. 
@@ -89,9 +69,6 @@ Requirements Fulfilled
 
 ### Inputs and Expected Outputs
 The tester the tester navigates to the map page of the app and inputs the specific tag for each building. The app should output a tag specific to that building.
-
-### Testing Requirements Covered
-- Requirement 5
 
 ***
 
@@ -119,8 +96,6 @@ The tester the tester navigates to the map page of the app and inputs the specif
 ### Inputs and Expected Outputs
 - The user selects the guest pane and logs into the app. The app should not provide a Harvey view to the user.
 
-### Testing and Requirements Covered
-- Requirement 2
 
 ## TEST #3
 ### Purpose 
@@ -132,8 +107,6 @@ The tester the tester navigates to the map page of the app and inputs the specif
 ### Inputs and Expected Outputs
 -  The user selects the requisite building to ensure that the overlay renders in the select portion of the screen around the building.
 
-### Testing and Requirements Covered
-- Requirement 2
 
 ***
 
@@ -162,7 +135,6 @@ The tester the tester navigates to the map page of the app and inputs the specif
 ### Inputs and Expected Outputs
 - The user provides the JSON file and loads the app, expecting it to return the correct structure and time formats for each of the classes
 
-### Testing and Requirements Covered
 
 ## TEST #3
 ### Purpose 
@@ -173,8 +145,6 @@ The tester the tester navigates to the map page of the app and inputs the specif
 
 ### Inputs and Expected Outputs
 - The user provides touch input to navigate to the calendar pane and the pane appears. 
-
-### Testing and Requirements Covered
 
 
 ***
@@ -196,9 +166,6 @@ The tester the tester navigates to the map page of the app and inputs the specif
 ### Actual Outputs
 - The login page rendered and prompted the user for input
 
-### Testing and Requirements Covered
-- Requirement 3
-
 ## TEST #2
 ### Purpose 
 - Test the default rendering of the Map Pane after signing in via the login page
@@ -210,9 +177,6 @@ The tester the tester navigates to the map page of the app and inputs the specif
 ### Inputs and Expected Outputs
 - Upon clicking the submit button, the login page disappears and the Map Pane renders
 
-### Testing Requirements Covered
-- Requirement 7
-
 ## TEST #3
 ### Purpose 
 - Test the GPS locating capabilities of the map by moving around campus
@@ -222,9 +186,6 @@ The tester the tester navigates to the map page of the app and inputs the specif
 
 ### Inputs and Expected Outputs
 - The user should move away from their current location to another location at least 50 meters away and the blue dot will follow on the map
-
-### Testing Requirements Covered
-- Requirement 8
 
 ***
 
@@ -239,8 +200,6 @@ The tester the tester navigates to the map page of the app and inputs the specif
 ### Inputs and Expected Outputs
 - The tester selects the directions option, and the app should produce a route. 
 
-### Testing and Requirements Covered
-
 ## TEST #2
 ### Purpose 
 - The user is able to a route originating from their current location. 
@@ -250,8 +209,6 @@ The tester the tester navigates to the map page of the app and inputs the specif
 
 ### Inputs and Expected Outputs
 - The tester selects a route and ensures that the app is able to recognize the current location. 
-
-### Testing and Requirements Covered
 
 ## TEST #3
 ### Purpose 
@@ -263,26 +220,11 @@ The tester the tester navigates to the map page of the app and inputs the specif
 ### Inputs and Expected Outputs
 - The tester walks around campus while the app is open and the app should return an accurate view of the location. 
 
-### Testing and Requirements Covered
-
 
 ***
 
 # Integration Testing
-### Database Testing Requirements - Location Table
-   1. Input the 'all' tag to the search bar
-   2. Input an collection of numbers to the search bar
-   3. Input an empty string to the search bar
-   4. Input a word tag that is not yet added to the database in the search bar
-   5. Input a valid tag that is in the database to the search bar
-   6. Input a valid tag with extraneous characters to the search bar
-   7. Add a tag to the database, then input that tag to the search bar
 
-### Database Testing Requirements - Event Table
-   1. Via the Add Event Form, input an event for the current day
-   2. Via the Add Event Form, input an event for the previous day
-   3. Via the Add Event Form, input an event for the following day
-   4. Via the Add Event Form, input an event for the following year
 
 ## TEST #1
 ### Purpose 
