@@ -6,6 +6,7 @@ For our product for this semester, as explained in the overview, we didn't get a
 
 ## Sprint Goals and Backlog
 For this sprint goal and backlog, as explained earlier above already, we had a lot planned out during our meeting for this sprint. However, things such as spring break, presentation week, and exam week messed up the schedule and motivation for everyone and got a little behind the schedule. But, things still got accomplished... sort of.
+
 ![](https://github.com/cs-utulsa/Start-TU-App/blob/main/images/Sprint6BD.png)
 
 
