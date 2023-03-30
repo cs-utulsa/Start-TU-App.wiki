@@ -15,8 +15,11 @@ Some of our team members went and talked to the TU IT people about getting acces
 
 
 ## Updated Tag System
-TBA
+This is a big part of this sprint, finally able to finish updating the entire tag system from previous versions. Works completely and intuitively with the building outlines. Each building now has multiple tags, accepted from front to back. Clicking on each building can now access information about the specific building. In the future, we plan to add self-taking pictures of each building that also displays the exact building, from multiple views. Also some basic information about the building as well, maybe a history, or Professors that have their offices here etc.
 
+
+## Facilitator and Settings
+Finally added an admin login page to the main login page, where each admin have different access and control compared to regular users (students and guest). 
 
 
 ## Unit Testing
