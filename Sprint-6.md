@@ -11,7 +11,7 @@ For this sprint goal and backlog, as explained earlier above already, we had a l
 
 
 ## Email Pane
-TBA
+Some of our team members went and talked to the TU IT people about getting access to the TU database for some of our programs, one of them was the email integration. The sad news is that they cannot give us full access, not even only read from our side. The good news is that we can get a "mimic" database that is exactly the same as the original, pretty much a copy, just won't be updated. But for this sprint, we wrote the basic integration for the emails, a preview that displays emails grouped into months, and also an expanded view to show the full message/text.
 
 
 ## Updated Tag System
