@@ -1,5 +1,5 @@
 ## Overview
-This is our second Spring of the second semester, our fifth overall. The main goal for this sprint was testing, particularly Unit and Integration, although we did some user testing as well to help us decide on Aesthetics. We are happy with how this sprint turned out, although there was a large setback with the snow week we had.
+This is our third Spring of the second semester, our sixth overall. A lot has happened leading up to this sprint where we had a lot in mind but cannot get to them due to reasons like low motivation (break). However, this doesn't mean we didn't get anything done at all. Things including testing, email pane and an updated tag system.
 
 ## Product Backlog
 One thing we realized we needed was to go over our overall product backlog, so we created and maintained an overall GitHub Project that can be found [here](https://github.com/orgs/cs-utulsa/projects/30). Most of the stuff on there was pretty basic, but there are some high priority items that we are really hoping to get done early next sprint.
