@@ -226,89 +226,29 @@ The tester the tester navigates to the map page of the app and inputs the specif
 # Integration Testing
 
 
-## TEST #1
+## TEST #1: Building Information
 ### Purpose 
-- Ensure that the location table from the database is accessible to the user by the tag search bar.\
-- Test that the location table of the database is fully functional within the app itself by way of the tag system
+- Ensure that the app differentiates between buildings and can access information without being hardcoded
 
 ### Setup 
-- Ensure pins are enabled (they aren't in the main branch because we are in the middle of switching systems)
+- Navigate to the Map Pane and ensure at least one building is displayed
 
-- Navigate to the Map Pane of the StartTU App
+- Click on the building, bringing up the overlay that displays information
 
-- Click in the search bar and input various tags
+### Expected Outcome
+- The building's name shows and if it has an associated code, the code is displayed as well
 
-### Inputs
-   1. Enter 'all'
-   2. Enter 'Ens'
-   3. Enter ''
-   4. Enter '111'
-   5. Enter 'Ens?!'
-   6. Enter 'dorm'
-
-### Expected Outputs
-   1. The map will display all pins
-   2. The map will display pins associated with the engineering college only
-   3. The map will not display pins
-   4. The map will not display pins
-   5. The map will not display pins
-   6. The map will not display pins
- 
-
-### Actual Outputs
-   1. The map displays all pins
-   2. The map displayed only pins related to the engineering college
-   3. The map did not display pins
-   4. The map did not display pins
-   5. The map did not display pins
-   6. The map did not display pins
-
-### Testing Requirements Covered:
-- Location Table Requirements 1 through 6
-
-## TEST #2
-
-### Purpose
-- Test that editing the database actually propagates to the app itself via the tag system
-
-### Setup
-- Add the tag 'dorm' to the Location table of the Database under John Mabee Hall
-
-- Navigate to the Map Pane of the StartTU app
-
-- Click in the search bar and input the new tag
-
-### Inputs
-   1. Enter 'dorm'
-
-### Expected Outputs
-   1. The map will display the pin for John Mabee Hall only
-
-### Actual Outputs
-   1. The map displayed only the pin for John Mabee Hall
-
-### Testing Requirements Covered
-- Location Table Requirement 7
-
-
-## TEST #3
+## TEST #2: Email Database
 ### Purpose 
-- Test the input of new events from the app to the database via display in the calendar
+- Ensure that the client-side database updates and displays correctly
 
 ### Setup 
-- Navigate to the Calendar Pane of the StartTU App
-- Touch the Plus Icon at the top of the screen to pull up the Add Event Form
-- Fill out the form with data for an imaginary event
-- Submit the form and navigate to the specific location on the Calendar
+- Add or edit some part of the email entries in the StartTU database
 
-### Inputs
-1. Event for the previous day
-2. Event for the current day
-3. Event for the following day
-4. Event for the following year
+- Sign into the StartTU app and log in as a non-guest
 
-### Expected Outputs
-1. The event appears on the calendar for the previous day
-2. The event appears on the calendar for the current day
-3. The event appears on the calendar for the following day
-4. After navigating to the following year on the calendar, the event appears
+- Navigate to the Email Pane
+
+### Expected Outcome
+- The added or edited email displays, including when clicked
+
