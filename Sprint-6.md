@@ -19,4 +19,4 @@ TBA
 
 
 ## Unit Testing
-The Sprint Specific assignment for this week is Unit Testing, particularly each team member needs to write three unit test cases. We also needed to write two integration tests. There is a page for that testing that can be found [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-6-Testing).
+This is our second round of unit testing for this semester. There is a page for that testing that can be found [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-6-Testing).
