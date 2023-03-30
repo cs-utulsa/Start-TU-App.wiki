@@ -14,124 +14,123 @@ Requirements Specification
 # Jason
 ## TEST #1
 ### Purpose 
-- The map pane produces responsive navigation when the user provides touch input
+- The map pane renders the correct boundaries around the campus.
 
 ### Setup 
-- The user navigates to the map pane
+-  Tester is located on campus.
 
 ### Inputs and Expected Outputs
-- Touch input with an associated response from the map pane in the direction of the touch input.
+- GPS input from campus and displays the correct frame of view.
 
 ### Testing and Requirements Covered
 
 
 ## TEST #2
 ### Purpose 
-- The user provides touch input to zoom into the map pane, and the interface responds accordingly. 
+- The map pane doesn't move away from campus when the tester walks away from campus.
 
 ### Setup 
 - The user navigates to the map pane
 
 ### Inputs and Expected Outputs
-- Touch input with two fingers pinching inwards. 
+-   The tester walks off campus to provide GPS input to ensure that the app fulfills the requisite error handling.
+Requirements Fulfilled
 
 ### Testing and Requirements Covered
 
 
 ## TEST #3
 ### Purpose 
-- The user provides touch input to zoom out of the map pane, and the interface responds accordingly. 
+- The JSON classes pane renders a view to the user
 
 ### Setup 
-- The user navigates to the map pane
+-  Navigate to the class pane from the navbar
 
 ### Inputs and Expected Outputs
 - Touch input with two fingers expanding outwards. 
 
 ### Testing and Requirements Covered
-
+- The user navigates to the class pane and expects that the Harvey class pane appears.
 ***
 
 # Ben
 ## TEST #1
 ### Purpose 
-- The overlays for the buildings appear when a user selects a building.
+- The classes in the Harvey pane are correct for the user.
 
 ### Setup 
-- The user navigates to the navigation pane. 
+- Navigate to the class pane from the navbar.
 
 ### Inputs and Expected Outputs
-- The tester provides touch input on a building on the map and the overlay will appear.  
+- The tester navigates to the Harvey pane from the navbar and expects that the classes are correct for each user.
 
 ### Testing Requirements Covered
 - Requirement 4
 
 ## TEST #2
 ### Purpose 
-- The overlays for the buildings disappear when the user selects an area outside of the overlay. 
+- Tag filters are correct for each building.
 
 ### Setup 
-- The tester selects one of the buildings on the navigation pane such that the overlay appears.
+- The tester is on the map page of the app. 
 
 ### Inputs and Expected Outputs
-- The tester provides touch input outside of the overlay and the overlay will disappear. 
+- The user inputs a specific tag for one of the building categories (i.e. engineering) and the app will return a set of buildings.
 
 ### Testing Requirements Covered
 - Requirement 6
 
-
 ## TEST #3
 ### Purpose 
-- The overlay for the buildings disappears when the user touches the Close button within the overlay
+- Tag filtering renders the correct buildings. 
 
 ### Setup 
-- Navigate to the map pane and select a building
+- The tester is on the map page of the app.
 
 ### Inputs and Expected Outputs
-- The tester performs touches the Close button within the overlay and the overlay then disappears 
+The tester the tester navigates to the map page of the app and inputs the specific tag for each building. The app should output a tag specific to that building.
 
 ### Testing Requirements Covered
 - Requirement 5
-
 
 ***
 
 # Bobby
 ## TEST #1
 ### Purpose 
-- The user is able to navigate to the schedule pane.
+- Logging in as a guest disallows the Harvey Pane.
 
 ### Setup 
-- The home page of the app.
+- The tester selects the guest login option in the login pane for the app.  
 
 ### Inputs and Expected Outputs
-- The user provides touch input on the schedule pane and the associated page appears. 
+- The user selects the guest pane and logs into the app. The app should not provide a Harvey view to the user.
 
 ### Testing and Requirements Covered
 - Requirement 2
 
 ## TEST #2
 ### Purpose 
-- The user is able to navigate to the map pane.
+- Logging in as a registered user brings up the Harvey Pane.
 
 ### Setup 
-- The home page of the app.
+-  The tester ensures that the guest login option in the login pane for the app is not selected. 
 
 ### Inputs and Expected Outputs
-- The user provides touch input on the map pane and the associated page appears. 
+- The user selects the guest pane and logs into the app. The app should not provide a Harvey view to the user.
 
 ### Testing and Requirements Covered
 - Requirement 2
 
 ## TEST #3
 ### Purpose 
-- The user is able to navigate to the map pane.
+- Clicking on buildings brings up overlay.
 
 ### Setup 
-- Any page of the app besides the map pane (homepage) 
+-  The tester ensures that the map pane is selected.
 
 ### Inputs and Expected Outputs
-- The user provides touch input on the map pane and the associated page appears. 
+-  The user selects the requisite building to ensure that the overlay renders in the select portion of the screen around the building.
 
 ### Testing and Requirements Covered
 - Requirement 2
@@ -141,26 +140,27 @@ Requirements Specification
 # Andres
 ## TEST #1
 ### Purpose 
-- To determine whether the building markers render in the map.
+- Inputting an empty search query brings up all buildings.
 
 ### Setup 
-- Navigation Tab
+- The tester ensures that the map pane is selected.
 
 ### Inputs and Expected Outputs
-- When the user selects the navigation tab, the building markers should appear.
+- The tester provides an empty search string to the search bar at the top of the screen and ensures that all of the buildings are rendered, rather than being excluded from the search screen.
+
 
 ### Testing and Requirements Covered
 
 
 ## TEST #2
 ### Purpose 
-- Determine whether the building markers accurately represent the location of buildings.
+- The JSON file for the map pane is parsed correctly
 
 ### Setup 
-- Navigate to the map pane.
+- The tester specifies a valid JSON file to serve as input to the app.
 
 ### Inputs and Expected Outputs
-- The tester views the navigation tab and verifies the accuracy of the placements. 
+- The user provides the JSON file and loads the app, expecting it to return the correct structure and time formats for each of the classes
 
 ### Testing and Requirements Covered
 
