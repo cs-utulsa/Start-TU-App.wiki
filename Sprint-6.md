@@ -5,7 +5,7 @@ This is our third Spring of the second semester, our sixth overall. A lot has ha
 For our product for this semester, as explained in the overview, we didn't get as much done as we first laid out the plan during our first week of planning. However, we did finish most of the tasks we put on there and found out the detail of the page [here](https://github.com/orgs/cs-utulsa/projects/33).
 
 ## Sprint Goals and Backlog
-
+![](https://github.com/cs-utulsa/Start-TU-App/blob/main/images/Sprint6BD.png)
 
 
 ## Email Pane
