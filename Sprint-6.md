@@ -14,4 +14,4 @@ We were finally able to get pass the phone security for the app to get the curre
 We also realized we needed to update our User Stories and make them more visible in our wiki. We have made a page specifically for our User Stories that can be found [here](https://github.com/cs-utulsa/Start-TU-App/wiki/User-Stories) and have both included our old User Stories as well as added some new ones for our newer features.
 
 ## Unit Testing
-The Sprint Specific assignment for this week is Unit Testing, particularly each team member needs to write three unit test cases. We also needed to write two integration tests. There is a page for that testing that can be found [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Testing).
+The Sprint Specific assignment for this week is Unit Testing, particularly each team member needs to write three unit test cases. We also needed to write two integration tests. There is a page for that testing that can be found [here](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-6-Testing).
