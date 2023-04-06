@@ -23,6 +23,7 @@ We plan to have a total of 3 sprints last semester, and we are on our 2nd of thi
 * [Sprint 4](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-4)
 * [Sprint 5](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-5)
 * [Sprint 6](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-6)
+* [Sprint 7](https://github.com/cs-utulsa/Start-TU-App/wiki/Sprint-7)
 
 ***
 
